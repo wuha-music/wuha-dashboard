@@ -1,7 +1,7 @@
 {
  "log": [
-  "Gmail: 60 Mails mit Label „Playlist Sub“, davon neu: 1",
-  "Soundcharts: 65 Playlists mit WUHA · Rest-Kontingent 991",
+  "Gmail: 60 Mails mit Label „Playlist Sub“, davon neu: 0",
+  "Soundcharts: heute keine Abfrage (nur Mo, Do; letzte: 2026-11-30).",
   "Spotify-API: Playlist-Inhalte gesperrt (403) – prüfe über Spotify-Einbettung (erste 100 Titel).",
   "Indie Pop: nur die ersten 100 Titel prüfbar, WUHA dort nicht dabei.",
   "Beauty of Synth & Rock: nur die ersten 100 Titel prüfbar, WUHA dort nicht dabei.",
@@ -2322,5 +2322,5 @@
   "playlists": 65,
   "songs": 80
  },
- "updated": "2026-11-30T05:34+00:00"
+ "updated": "2026-11-30T07:27+00:00"
 }
