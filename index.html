@@ -615,7 +615,8 @@ function renderPosts(P){
   if(next) h+=`<article class="card gap" style="--c:var(--accent-2)"><div class="nextup"><div><div class="biglab">Als Nächstes</div><b>${esc(next.nr)} · ${esc(next.target)}</b></div><div>${tag(next)} <span class="biglab">${when(next)} · ${esc(next.platform)}</span></div></div></article>`;
   h+=`<details id="postList"><summary><b>${fmt(open.length)} offene Posts</b> · ${fmt(posts.length)} gesamt – Liste anzeigen</summary><div class="tablewrap gap"><table><thead><tr><th>Datum</th><th>Nr.</th><th>Thema</th><th>Plattform</th><th>Status</th><th></th></tr></thead><tbody>${
     posts.slice().sort((a,b)=>(a.date||"9999").localeCompare(b.date||"9999")).map(p=>`<tr class="${p.status==="Gepostet"?"done":""}"><td>${when(p)}</td><td>${esc(p.nr)}</td><td>${esc(p.target)}${p.clip_fehlt&&p.status!=="Gepostet"?` <span class="biglab">· Clip fehlt</span>`:""}</td><td>${esc(p.platform)}</td><td>${tag(p)}</td><td>${link(p)}</td></tr>`).join("")}</tbody></table></div></details>`;
-  h+=`<p class="biglab">Stand ${deDate(P.stand)} · Bearbeiten im <a href="https://claude.ai/artifact/2v38dE4SfUDDqftHSrmF5Z" target="_blank" rel="noopener" style="color:var(--text)">Postingplan-Dashboard →</a></p>`;
+  const ab=P.abgleich&&P.abgleich.zeit?` · Abgleich ${deDate(P.abgleich.zeit.slice(0,10))} ${esc(P.abgleich.zeit.slice(11,16))}`:"";
+  h+=`<p class="biglab">Stand ${deDate(P.stand)}${ab} · Bearbeiten im <a href="${esc(P.quelle_url||"https://claude.ai/artifact/SX5fwoxsR56E2j7smNAA9P")}" target="_blank" rel="noopener" style="color:var(--text)">Weekly Social Plan →</a></p>`;
   box.innerHTML=h;
   const el=document.getElementById("postList");
   try{ el.open=localStorage.getItem("wuha_posts_open")==="1"; }catch(e){}
