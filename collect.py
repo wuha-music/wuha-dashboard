@@ -380,6 +380,37 @@ def apple_imports(hist):
             log(f"Apple-Import: {name} ({len(rows) - 1} Songs, Spalten: {', '.join(hdr)})")
 
 
+def apple_manual(hist):
+    """Gesamtstand aus Apple Music for Artists (Übersicht → Insgesamt), von Hand in
+    data/imports/apple_gesamt.csv: Datum;Wiedergaben;Hörer pro Tag;Shazams;Radio Spins;Käufe.
+    Die neueste Zeile ersetzt die Summen aus dem Song-Export (Songtabelle bleibt)."""
+    path = os.path.join(DATA, "imports", "apple_gesamt.csv")
+    if not os.path.exists(path):
+        return
+    rows = [r for r in _read_csv(path) if any(c.strip() for c in r)]
+    if len(rows) < 2:
+        return
+    hdr = [h.strip() for h in rows[0]]
+    dcol = _pick(hdr, "datum", "date")
+    cols = {"plays": _pick(hdr, "wiedergabe", "plays"), "listeners": _pick(hdr, "hörer", "hoerer", "listener"),
+            "shazams": _pick(hdr, "shazam"), "radio_spins": _pick(hdr, "spin"), "purchases": _pick(hdr, "kauf", "käufe", "purchase")}
+    best = None
+    for r in rows[1:]:
+        d = _parse_date(r[hdr.index(dcol)]) if dcol and hdr.index(dcol) < len(r) else None
+        if d and (best is None or d >= best[0]):
+            best = (d, r)
+    if not best:
+        return
+    d, r = best
+    tot = dict(hist.get("apple_totals") or {})
+    for k, c in cols.items():
+        if c and hdr.index(c) < len(r) and r[hdr.index(c)].strip():
+            tot[k] = num(r[hdr.index(c)])
+    hist["apple_totals"] = tot
+    hist["apple_totals_stand"] = d
+    log(f"Apple-Gesamtstand von Hand: {d} ({tot})")
+
+
 # --------------------------------------------- Google Analytics 4 (Website)
 
 def ga4(hist):
@@ -489,6 +520,10 @@ def main():
         apple_imports(hist)
     except Exception as e:  # noqa: BLE001
         log(f"Apple-Import: Fehler - {e}")
+    try:
+        apple_manual(hist)
+    except Exception as e:  # noqa: BLE001
+        log(f"Apple-Gesamtstand: Fehler - {e}")
     hist["playlists"] = playlists()
     hist["updated"] = dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes")
     hist["log"] = LOG
