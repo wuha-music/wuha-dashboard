@@ -320,9 +320,17 @@ def apple_imports(hist):
     files = sorted(glob.glob(os.path.join(DATA, "imports", "apple", "*.csv")))
     hist.pop("apple_catalog", None)
     hist.pop("apple_totals", None)
+    hist.pop("apple_totals_stand", None)
     if not files:
         return
     daily = hist.setdefault("apple_daily", {})
+    # Mehrere Song-Exporte: nur der neueste zählt (Enddatum im Dateinamen, sonst Änderungszeit)
+    def _end(path):
+        m = re.findall(r"(\d{4}-\d{2}-\d{2})", os.path.basename(path))
+        return m[-1] if m else dt.datetime.fromtimestamp(os.path.getmtime(path)).date().isoformat()
+    cats = [f for f in files if re.match(r"(songs|albums|playlists|tracks)_", os.path.basename(f).lower())]
+    newest = max(cats, key=_end) if cats else None
+    files = [f for f in files if f not in cats or f == newest]
     for path in files:
         try:
             rows = [r for r in _read_csv(path) if any(c.strip() for c in r)]
@@ -375,8 +383,9 @@ def apple_imports(hist):
             hist["apple_catalog"] = {
                 "source": name,
                 "updated": dt.datetime.fromtimestamp(os.path.getmtime(path)).date().isoformat(),
-                "headers": hdr, "rows": rows[1:]}
+                "stand": _end(path), "headers": hdr, "rows": rows[1:]}
             hist["apple_totals"] = totals
+            hist["apple_totals_stand"] = _end(path)
             log(f"Apple-Import: {name} ({len(rows) - 1} Songs, Spalten: {', '.join(hdr)})")
 
 
@@ -402,6 +411,10 @@ def apple_manual(hist):
     if not best:
         return
     d, r = best
+    csv_stand = (hist.get("apple_catalog") or {}).get("stand")
+    if csv_stand and csv_stand >= d:
+        log(f"Apple: Song-Export vom {csv_stand} ist aktueller als der Gesamtstand von Hand ({d}) - Export zählt.")
+        return
     tot = dict(hist.get("apple_totals") or {})
     for k, c in cols.items():
         if c and hdr.index(c) < len(r) and r[hdr.index(c)].strip():
