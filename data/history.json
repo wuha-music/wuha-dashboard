@@ -5,13 +5,13 @@
    "Wiedergaben",
    "Durchschn. Hörer:innen pro Tag",
    "Shazam-Anzahl",
-   "Radio Spins",
+   "Radio Spins",
    "Käufe"
   ],
   "rows": [
    [
     "Caroline (Extended Club Mix)",
-    "27",
+    "28",
     "1",
     "1",
     "0",
@@ -22,7 +22,7 @@
     "10",
     "1",
     "3",
-    "73",
+    "75",
     "0"
    ],
    [
@@ -54,7 +54,7 @@
     "2",
     "1",
     "0",
-    "1",
+    "2",
     "0"
    ],
    [
@@ -74,15 +74,15 @@
     "0"
    ]
   ],
-  "source": "songs_1790726364_2015-06-30_2026-11-07.csv",
+  "source": "songs_1790726364_2015-06-30_2026-11-30.csv",
   "updated": "2026-11-30"
  },
  "apple_daily": {},
  "apple_totals": {
   "listeners": 1,
-  "plays": 55,
+  "plays": 56,
   "purchases": 2,
-  "radio_spins": 90,
+  "radio_spins": 93,
   "shazams": 12
  },
  "config": {
@@ -966,7 +966,8 @@
   "Spotify-Import: WUHA-audience-timeline.csv (1056 Tage)",
   "Google Analytics: 74 Tage geladen",
   "Google Analytics: Länder für 73 Tage geladen",
-  "Apple-Import: songs_1790726364_2015-06-30_2026-11-07.csv (8 Songs, Spalten: Titel, Wiedergaben, Durchschn. Hörer:innen pro Tag, Shazam-Anzahl, Radio Spins, Käufe)"
+  "Apple-Import: songs_1790726364_2015-06-30_2026-11-07.csv (8 Songs, Spalten: Titel, Wiedergaben, Durchschn. Hörer:innen pro Tag, Shazam-Anzahl, Radio Spins, Käufe)",
+  "Apple-Import: songs_1790726364_2015-06-30_2026-11-30.csv (8 Songs, Spalten: Titel, Wiedergaben, Durchschn. Hörer:innen pro Tag, Shazam-Anzahl, Radio Spins, Käufe)"
  ],
  "playlists": {
   "headers": [
@@ -1820,8 +1821,8 @@
    "facebook": {
     "followers": 1164,
     "likes": 1164,
-    "reach": 12,
-    "views": 44
+    "reach": 13,
+    "views": 45
    },
    "instagram": {
     "followers": 80,
@@ -7131,5 +7132,5 @@
    "streams": 17
   }
  },
- "updated": "2026-11-30T06:25+00:00"
+ "updated": "2026-11-30T07:16+00:00"
 }
