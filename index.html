@@ -622,7 +622,22 @@ function renderPosts(P){
   try{ el.open=localStorage.getItem("wuha_posts_open")==="1"; }catch(e){}
   el.addEventListener("toggle",()=>{ try{ localStorage.setItem("wuha_posts_open", el.open?"1":"0"); }catch(e){} });
 }
-fetch("data/postingplan.json?"+Date.now()).then(r=>r.json()).then(renderPosts)
+// Live-Status aus Google Sheet "WUHA Postingplan Status" (vom Posting-Check geschrieben)
+const POST_SHEET="https://docs.google.com/spreadsheets/d/1CM1op_fHi1ajndXaTnVlMuF6pifnQlGvwhvHm-14ZMc/gviz/tq?tqx=out:csv";
+function postSheet(){
+  return fetch(POST_SHEET+"&t="+Date.now()).then(r=>r.ok?r.text():"").then(t=>{
+    const m={}; let last="";
+    t.split(/\r?\n/).slice(1).forEach(l=>{ const c=l.split(",").map(x=>x.replace(/^"|"$/g,"").trim());
+      if(/^(mm|pc|li)\d+$/.test(c[0]) && /^(posted|planned|todo)$/.test(c[1])){ m[c[0]]=c[1]; if((c[2]||"")>last) last=c[2]; } });
+    return {m,last};
+  }).catch(()=>({m:{},last:""}));
+}
+Promise.all([fetch("data/postingplan.json?"+Date.now()).then(r=>r.json()), postSheet()]).then(([P,S])=>{
+  const MAP={posted:"Gepostet",planned:"Geplant",todo:"Entwurf"};
+  if(Object.keys(S.m).length){ (P.posts||[]).forEach(p=>{ if(S.m[p.id]) p.status=MAP[S.m[p.id]]; });
+    if(S.last && S.last>(P.stand||"")) P.stand=S.last; }
+  renderPosts(P);
+})
   .catch(()=>{ document.getElementById("posts").innerHTML=`<div class="note">Postingplan noch nicht vorhanden.</div>`; });
 </script>
 </body>
