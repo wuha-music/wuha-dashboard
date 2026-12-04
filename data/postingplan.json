@@ -1,10 +1,17 @@
 {
- "stand": "2026-11-29",
+ "stand": "2026-12-03",
  "quelle": "WUHA – Weekly Social Plan (Cowork)",
  "quelle_url": "https://claude.ai/artifact/SX5fwoxsR56E2j7smNAA9P",
  "abgleich": {
-  "zeit": "2026-12-03T05:09+01:00",
-  "geaendert": []
+  "zeit": "2026-12-04T05:09+01:00",
+  "geaendert": [
+   "MM #2: Geplant → Gepostet",
+   "Listen #1: Geplant → Gepostet",
+   "Listen #2: Entwurf → Geplant",
+   "Listen #3: Entwurf → Geplant",
+   "Listen #4: Entwurf → Geplant",
+   "Listen #5: Entwurf → Geplant"
+  ]
  },
  "posts": [
   {
@@ -50,7 +57,7 @@
    "time": "19:00",
    "platform": "IG · TikTok · FB",
    "target": "Midnight Mile · Caroline (feat. Marc Voc)",
-   "status": "Geplant",
+   "status": "Gepostet",
    "file": "",
    "url": "",
    "clip_fehlt": false
@@ -62,7 +69,7 @@
    "time": "19:00",
    "platform": "IG · TikTok · FB",
    "target": "Listen · All our songs. One link.",
-   "status": "Geplant",
+   "status": "Gepostet",
    "file": "",
    "url": "",
    "clip_fehlt": false
@@ -98,7 +105,7 @@
    "time": "19:00",
    "platform": "IG · TikTok · FB",
    "target": "Listen · Start with Losing My Shape",
-   "status": "Entwurf",
+   "status": "Geplant",
    "file": "",
    "url": "",
    "clip_fehlt": false
@@ -134,7 +141,7 @@
    "time": "19:00",
    "platform": "IG · TikTok · FB",
    "target": "Listen · Music for the drive home",
-   "status": "Entwurf",
+   "status": "Geplant",
    "file": "",
    "url": "",
    "clip_fehlt": false
@@ -170,7 +177,7 @@
    "time": "19:00",
    "platform": "IG · TikTok · FB",
    "target": "Listen · Something for the holidays",
-   "status": "Entwurf",
+   "status": "Geplant",
    "file": "",
    "url": "",
    "clip_fehlt": false
@@ -206,7 +213,7 @@
    "time": "19:00",
    "platform": "IG · TikTok · FB",
    "target": "Listen · Thank you for listening in 2026",
-   "status": "Entwurf",
+   "status": "Geplant",
    "file": "",
    "url": "",
    "clip_fehlt": false
