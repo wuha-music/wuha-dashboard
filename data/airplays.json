@@ -553,8 +553,8 @@
  ],
  "summary": {
   "total": 55,
-  "last7": 1,
-  "last30": 20,
+  "last7": 0,
+  "last30": 18,
   "stations": {
    "Amazing Radio USA": 40,
    "Amazing Radio": 15
@@ -563,7 +563,7 @@
    "Losing My Shape": 55
   }
  },
- "updated": "2026-12-03T06:42+00:00",
+ "updated": "2026-12-04T05:29+00:00",
  "log": [
   "Gmail: 4 Airplay-Mails gelesen, 63 Einträge gefunden."
  ]
