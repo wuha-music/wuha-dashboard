@@ -76,7 +76,7 @@
   ],
   "source": "songs_1790726364_2015-06-30_2026-11-30.csv",
   "stand": "2026-11-30",
-  "updated": "2026-12-06"
+  "updated": "2026-12-07"
  },
  "apple_daily": {},
  "apple_totals": {
@@ -445,6 +445,9 @@
   },
   "2026-12-05": {
    "China": 2,
+   "Singapore": 1
+  },
+  "2026-12-06": {
    "Singapore": 1
   }
  },
@@ -1018,14 +1021,20 @@
    "sessions": 3,
    "users": 3,
    "views": 3
+  },
+  "2026-12-06": {
+   "new_users": 1,
+   "sessions": 1,
+   "users": 1,
+   "views": 1
   }
  },
  "log": [
   "Meta: Seite 'WUHA' über Personen-Token gefunden",
   "Spotify-Import: 0-soundcharts-followers.csv (3 Tage)",
   "Spotify-Import: WUHA-audience-timeline.csv (1056 Tage)",
-  "Google Analytics: 74 Tage geladen",
-  "Google Analytics: Länder für 73 Tage geladen",
+  "Google Analytics: 75 Tage geladen",
+  "Google Analytics: Länder für 74 Tage geladen",
   "Apple-Import: songs_1790726364_2015-06-30_2026-11-30.csv (8 Songs, Spalten: Titel, Wiedergaben, Durchschn. Hörer:innen pro Tag, Shazam-Anzahl, Radio Spins, Käufe)"
  ],
  "playlists": {
@@ -1036,7 +1045,7 @@
   ],
   "rows": [],
   "source": "playlists_manuell.csv",
-  "updated": "2026-12-06"
+  "updated": "2026-12-07"
  },
  "snapshots": {
   "2026-11-08": {
@@ -2137,6 +2146,46 @@
    "tiktok": {
     "followers": 106,
     "likes": 539,
+    "videos": 46
+   },
+   "whatsapp": {
+    "followers": 7
+   },
+   "youtube": {
+    "followers": 11,
+    "videos": 22,
+    "views_total": 4688
+   }
+  },
+  "2026-12-07": {
+   "bandsintown": {
+    "events": 0,
+    "followers": 32
+   },
+   "deezer": {
+    "albums": 7,
+    "followers": 0
+   },
+   "facebook": {
+    "followers": 1163,
+    "likes": 1163,
+    "reach": 8,
+    "views": 46
+   },
+   "instagram": {
+    "followers": 80,
+    "posts": 50,
+    "profile_views": 0,
+    "reach": 1,
+    "views": 1
+   },
+   "soundcloud": {
+    "followers": 55,
+    "tracks": 7
+   },
+   "tiktok": {
+    "followers": 107,
+    "likes": 541,
     "videos": 46
    },
    "whatsapp": {
@@ -7431,5 +7480,5 @@
    "streams": 17
   }
  },
- "updated": "2026-12-06T06:05+00:00"
+ "updated": "2026-12-07T06:24+00:00"
 }
