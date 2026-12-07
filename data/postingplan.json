@@ -3,8 +3,10 @@
  "quelle": "WUHA – Weekly Social Plan (Cowork)",
  "quelle_url": "https://claude.ai/artifact/SX5fwoxsR56E2j7smNAA9P",
  "abgleich": {
-  "zeit": "2026-12-06T05:08+01:00",
-  "geaendert": []
+  "zeit": "2026-12-07T05:08+01:00",
+  "geaendert": [
+   "#3: Geplant → Gepostet"
+  ]
  },
  "posts": [
   {
@@ -74,7 +76,7 @@
    "time": "19:00",
    "platform": "IG · TikTok · FB",
    "target": "Milano · Caroline",
-   "status": "Geplant",
+   "status": "Gepostet",
    "file": "",
    "url": "",
    "clip_fehlt": false
