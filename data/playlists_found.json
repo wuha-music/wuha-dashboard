@@ -1,7 +1,7 @@
 {
  "log": [
   "Gmail: 61 Mails mit Label „Playlist Sub“, davon neu: 0",
-  "Soundcharts: heute keine Abfrage (nur Mo, Do; letzte: 2026-12-03).",
+  "Soundcharts: 65 Playlists mit WUHA · Rest-Kontingent 989",
   "Spotify-API: Playlist-Inhalte gesperrt (403) – prüfe über Spotify-Einbettung (erste 100 Titel).",
   "Indie Pop: nur die ersten 100 Titel prüfbar, WUHA dort nicht dabei.",
   "Beauty of Synth & Rock: nur die ersten 100 Titel prüfbar, WUHA dort nicht dabei.",
@@ -81,19 +81,19 @@
    "checked_ok": true,
    "count": 1,
    "first_seen": "2026-11-29",
-   "followers": 540,
+   "followers": 541,
    "followers_text": "539",
    "id": "00Z3lJVPuxnUGJsyBpYyWs",
    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84e76dcc2fdc0a74e638f34f98",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "New Releases 2026 🎧",
    "names": [
     "New Releases 2026 🎧"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 101,
@@ -103,7 +103,7 @@
    ],
    "source": "Soundcharts",
    "status": "aktiv",
-   "total_tracks": 152,
+   "total_tracks": 155,
    "url": "https://open.spotify.com/playlist/00Z3lJVPuxnUGJsyBpYyWs",
    "verified": true
   },
@@ -116,15 +116,15 @@
    "followers_text": "197",
    "id": "02UAatyNI04LXDMWkVjcWC",
    "image": "",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "All Pressure | Trap Rap 2026",
    "names": [
     "All Pressure | Trap Rap 2026"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 608,
@@ -140,15 +140,15 @@
   },
   "04m26uaakUgjTe8rdxuF02": {
    "checked_ok": true,
-   "count": 1,
+   "count": 0,
    "first_seen": "2026-12-02",
    "followers": 841,
    "followers_text": "841",
    "id": "04m26uaakUgjTe8rdxuF02",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72c1a5a28b6d481e13ceefb9f16",
-   "last_check": "2026-12-03",
+   "last_check": "2026-12-07",
    "last_seen": "2026-12-03",
-   "missing_since": null,
+   "missing_since": "2026-12-07",
    "name": "Joyful Jams - R&B | HIP  HOP | ELECTRONIC / EDM | POP |",
    "names": [
     "Joyful Jams - R&B | HIP  HOP | ELECTRONIC / EDM | POP |",
@@ -164,7 +164,7 @@
     }
    ],
    "source": "Soundcharts",
-   "status": "aktiv",
+   "status": "entfernt",
    "total_tracks": 47,
    "url": "https://open.spotify.com/playlist/04m26uaakUgjTe8rdxuF02",
    "verified": true
@@ -174,19 +174,19 @@
    "count": 1,
    "curator": "Inorganic Era",
    "first_seen": "2026-11-16",
-   "followers": 719,
+   "followers": 722,
    "followers_text": "702",
    "id": "0A9UO64gbX7F1YzHsb5xPh",
    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000d72c076d61ea7956ed6093ed1061",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Talent Festival",
    "names": [
     "Talent Festival"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 23,
@@ -196,7 +196,7 @@
    ],
    "source": "Soundcharts",
    "status": "aktiv",
-   "total_tracks": 48,
+   "total_tracks": 57,
    "url": "https://open.spotify.com/playlist/0A9UO64gbX7F1YzHsb5xPh",
    "verified": true
   },
@@ -204,34 +204,34 @@
    "checked_ok": true,
    "count": 2,
    "first_seen": "2026-10-09",
-   "followers": 491,
+   "followers": 490,
    "followers_text": "486",
    "id": "0BKFCBxiowSdqsWIgVnlGs",
    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84983cec4184ab07ba12983173",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Edren’s Best Singers of Instagram",
    "names": [
     "Edren’s Best Singers of Instagram"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 261,
-     "pos": 261,
+     "pos": 262,
      "title": "Losing My Shape"
     },
     {
      "peak": 688,
-     "pos": 688,
+     "pos": 689,
      "title": "Nothing Is Forever"
     }
    ],
    "source": "Soundcharts",
    "status": "aktiv",
-   "total_tracks": 714,
+   "total_tracks": 716,
    "url": "https://open.spotify.com/playlist/0BKFCBxiowSdqsWIgVnlGs",
    "verified": true
   },
@@ -239,18 +239,18 @@
    "checked_ok": true,
    "count": 1,
    "first_seen": "2026-08-11",
-   "followers": 929,
+   "followers": 938,
    "id": "0EryoyebNNQBSkCKuDS5ej",
    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da840d57f097db66c2f3c0b3acab",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "We Know How You Feel",
    "names": [
     "We Know How You Feel"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 32,
@@ -260,7 +260,7 @@
    ],
    "source": "Soundcharts",
    "status": "aktiv",
-   "total_tracks": 1137,
+   "total_tracks": 1151,
    "url": "https://open.spotify.com/playlist/0EryoyebNNQBSkCKuDS5ej",
    "verified": true
   },
@@ -271,15 +271,15 @@
    "followers": 298,
    "id": "0Gc0cUSwNxq0M0rgGtHIE7",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84c1a586ee20042187dd2837b6",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Breaking Free",
    "names": [
     "Breaking Free"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 57,
@@ -297,18 +297,18 @@
    "checked_ok": true,
    "count": 1,
    "first_seen": "2026-09-21",
-   "followers": 201,
+   "followers": 211,
    "id": "0LBVIXBqYxQffH9Jn3JhPH",
    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84656bcc8bd1923f7f45162f08",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Run on Repeat",
    "names": [
     "Run on Repeat"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 87,
@@ -318,7 +318,7 @@
    ],
    "source": "Soundcharts",
    "status": "aktiv",
-   "total_tracks": 251,
+   "total_tracks": 250,
    "url": "https://open.spotify.com/playlist/0LBVIXBqYxQffH9Jn3JhPH",
    "verified": true
   },
@@ -326,18 +326,18 @@
    "checked_ok": true,
    "count": 1,
    "first_seen": "2026-07-09",
-   "followers": 495,
+   "followers": 494,
    "id": "0OXnamjfxNMMtV2Jcl8g1a",
    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8449498061c5a26c1a57e23600",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Trap Royale",
    "names": [
     "Trap Royale"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 333,
@@ -358,15 +358,15 @@
    "followers": 245,
    "id": "0Po2ANi88BwAFPtsjxPv5F",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84895a6672e78ecb7e5f10fec0",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Taste Me (Delicious Edition)",
    "names": [
     "Taste Me (Delicious Edition)"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 255,
@@ -388,8 +388,8 @@
    "followers_text": "2.87K",
    "id": "0SzwLWL9OEqxDJzBgets7u",
    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84cb8ac28d00bc9499474c99b8",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "GAY ARTIST Playlist  2026",
    "names": [
@@ -397,7 +397,7 @@
     "GAY ARTIST Playlist 2026"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 28,
@@ -418,15 +418,15 @@
    "followers": 156,
    "id": "0TviJc4OdrhW7AE7gg61z8",
    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84d658e8917bd5ad1ec81c294b",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Delicious Glam Edition 💎",
    "names": [
     "Delicious Glam Edition 💎"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 384,
@@ -452,15 +452,15 @@
    "followers": 117,
    "id": "0W6qRK06E05ekT4pH6FkVS",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84f6c5b1994d9489bc54be0e62",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Indie Pop Discovery",
    "names": [
     "Indie Pop Discovery"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 239,
@@ -481,15 +481,15 @@
    "followers": 285,
    "id": "0WdD4mkT4p5rTSi8QhlxqV",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8481db27926a5540be3b7c2c9c",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Restaurant Music 2025",
    "names": [
     "Restaurant Music 2025"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 15,
@@ -510,40 +510,40 @@
    "followers": 362,
    "id": "0WnOSOpJD6SZn0g85q1p16",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8412888362a29356694ea115b3",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Playlist Car Music",
    "names": [
     "Playlist Car Music"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 764,
-     "pos": 855,
+     "pos": 852,
      "title": "Rainbow Eyes - EDM Club Mix"
     },
     {
-     "peak": 1059,
-     "pos": 1059,
+     "peak": 1056,
+     "pos": 1056,
      "title": "Caroline"
     },
     {
-     "peak": 1119,
-     "pos": 1119,
+     "peak": 1116,
+     "pos": 1116,
      "title": "Caroline - Extended Club Mix"
     },
     {
-     "peak": 1249,
-     "pos": 1249,
+     "peak": 1246,
+     "pos": 1246,
      "title": "Nothing Is Forever"
     }
    ],
    "source": "Soundcharts",
    "status": "aktiv",
-   "total_tracks": 1858,
+   "total_tracks": 1865,
    "url": "https://open.spotify.com/playlist/0WnOSOpJD6SZn0g85q1p16",
    "verified": true
   },
@@ -554,25 +554,25 @@
    "followers": 341,
    "id": "0s43Yf8S3m01oZvhf4WZjb",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da847505ccf4496c9cddf467c9bb",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Indie Italia spotify playlist",
    "names": [
     "Indie Italia spotify playlist"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
-     "peak": 3355,
-     "pos": 3355,
+     "peak": 3351,
+     "pos": 3351,
      "title": "Rainbow Eyes - EDM Club Mix"
     }
    ],
    "source": "Soundcharts",
    "status": "aktiv",
-   "total_tracks": 3670,
+   "total_tracks": 3672,
    "url": "https://open.spotify.com/playlist/0s43Yf8S3m01oZvhf4WZjb",
    "verified": true
   },
@@ -583,15 +583,15 @@
    "followers": 223,
    "id": "0vFTM2qnCGQ20xoaAJBgjp",
    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8414b5e193abba0b6c6ce26950",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Edren's Most Talented Singers Friends",
    "names": [
     "Edren's Most Talented Singers Friends"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 115,
@@ -601,7 +601,7 @@
    ],
    "source": "Soundcharts",
    "status": "aktiv",
-   "total_tracks": 338,
+   "total_tracks": 340,
    "url": "https://open.spotify.com/playlist/0vFTM2qnCGQ20xoaAJBgjp",
    "verified": true
   },
@@ -612,15 +612,15 @@
    "followers": 240,
    "id": "19nc440mgBE9HqWKiTYjl2",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8446e81cba3b87751b10cde964",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Girls night out  2025",
    "names": [
     "Girls night out  2025"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 15,
@@ -641,7 +641,7 @@
    "followers": 642,
    "followers_text": "642",
    "id": "1CqYaN9Iv3NmsizW6Z4cFd",
-   "last_check": "2026-12-06",
+   "last_check": "2026-12-07",
    "name": "Indie Pop",
    "names": [
     "Indie Pop"
@@ -656,19 +656,19 @@
    "checked_ok": true,
    "count": 1,
    "first_seen": "2026-11-11",
-   "followers": 420,
+   "followers": 421,
    "followers_text": "380",
    "id": "1FDGE3uBOys5bOHqvVAuhk",
    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84785004826e47e8ae265a2b44",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Dreampop and Shoegaze 2026",
    "names": [
     "Dreampop and Shoegaze 2026"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 141,
@@ -678,7 +678,7 @@
    ],
    "source": "Soundcharts",
    "status": "aktiv",
-   "total_tracks": 213,
+   "total_tracks": 218,
    "url": "https://open.spotify.com/playlist/1FDGE3uBOys5bOHqvVAuhk",
    "verified": true
   },
@@ -689,15 +689,15 @@
    "followers": 161,
    "id": "1MWIOdBGzrRz5f5fCv1qbT",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a55242b5c70ddc3d13e698fd",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Edm mix",
    "names": [
     "Edm mix"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 81,
@@ -718,15 +718,15 @@
    "followers": 464,
    "id": "1N6lFsop6lxrvELfg0q45I",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84d4e967e61064495d858ded2f",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Pop Vibes For Happy Guys",
    "names": [
     "Pop Vibes For Happy Guys"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 175,
@@ -744,19 +744,19 @@
    "checked_ok": true,
    "count": 1,
    "first_seen": "2026-10-27",
-   "followers": 296,
+   "followers": 297,
    "followers_text": "293",
    "id": "1QO8waF0cvXqmJExXTkpGg",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84cd91710828624391b4521385",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "SELECTION JEFFINHO RYPLAY",
    "names": [
     "SELECTION JEFFINHO RYPLAY"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 77,
@@ -774,18 +774,18 @@
    "checked_ok": true,
    "count": 1,
    "first_seen": "2025-11-12",
-   "followers": 572,
+   "followers": 571,
    "id": "1UAAXbCUqhTWG7W1XehHbK",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84117e0125b725801bf98d1be7",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Indie Music Artists Essentials",
    "names": [
     "Indie Music Artists Essentials"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 47,
@@ -806,15 +806,15 @@
    "followers": 188,
    "id": "1VFRkHaKkqSvvnsTfrM3k3",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8417f8cb6372f45079c12b2bbd",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Singer Songwriter",
    "names": [
     "Singer Songwriter"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 106,
@@ -834,7 +834,7 @@
    "first_seen": "2026-07-19",
    "followers": null,
    "id": "1YmZnOsxn3cyDArHtrxXyM",
-   "last_check": "2026-12-06",
+   "last_check": "2026-12-07",
    "name": "Beauty of Synth & Rock",
    "names": [
     "Beauty of Synth & Rock"
@@ -852,15 +852,15 @@
    "followers": 170,
    "id": "1iYqy7MBoFUI8tcYzyafs9",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da843a31023d6fe2468a22979467",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Best of Pop",
    "names": [
     "Best of Pop"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 791,
@@ -881,15 +881,15 @@
    "followers": 1305,
    "id": "1vjfA6wxFVLjq5NfcpZeqh",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da848f4b5805d043adda49574f45",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "House & EDM Mix",
    "names": [
     "House & EDM Mix"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 45,
@@ -910,15 +910,15 @@
    "followers": 523,
    "id": "25aRgZNSk3GVTfkXywu5z1",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da840b8e15668e7d7ee376dd384b",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "CaliVada Pop Fair",
    "names": [
     "CaliVada Pop Fair"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 14,
@@ -939,15 +939,15 @@
    "followers": 650,
    "id": "2Fj8SO62BIbsNTihx20ZG1",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8462b1f42e19797d928b3b32dd",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Indie Pop Hits",
    "names": [
     "Indie Pop Hits"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 1632,
@@ -968,15 +968,15 @@
    "followers": 855,
    "id": "2L3X6HRFG8JQSKUkHf9vLj",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84b3532dce00f391603deb59bf",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "2026 | Feel Good Moments",
    "names": [
     "2026 | Feel Good Moments"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 77,
@@ -986,7 +986,7 @@
    ],
    "source": "Soundcharts",
    "status": "aktiv",
-   "total_tracks": 543,
+   "total_tracks": 548,
    "url": "https://open.spotify.com/playlist/2L3X6HRFG8JQSKUkHf9vLj",
    "verified": true
   },
@@ -997,7 +997,7 @@
    "followers": 375,
    "followers_text": "375",
    "id": "2MhOSkXEtTzjEqkKZEHGFD",
-   "last_check": "2026-12-06",
+   "last_check": "2026-12-07",
    "name": "Car Radio Vibes",
    "names": [
     "Car Radio Vibes"
@@ -1015,15 +1015,15 @@
    "followers": 443,
    "id": "2Q0TBSb9oUyp38i7fBvaxJ",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8411d685c3881bf9d9c74b4790",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Hit Music",
    "names": [
     "Hit Music"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 128,
@@ -1041,18 +1041,18 @@
    "checked_ok": true,
    "count": 1,
    "first_seen": "2026-09-03",
-   "followers": 1675,
+   "followers": 1676,
    "id": "2Si5A50qdqcZDUdDJfQuUz",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84eb73da343f3d4c255b4be2ad",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "2026 | Just Hit Shuffle",
    "names": [
     "2026 | Just Hit Shuffle"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 1427,
@@ -1062,7 +1062,7 @@
    ],
    "source": "Soundcharts",
    "status": "aktiv",
-   "total_tracks": 1698,
+   "total_tracks": 1718,
    "url": "https://open.spotify.com/playlist/2Si5A50qdqcZDUdDJfQuUz",
    "verified": true
   },
@@ -1070,18 +1070,18 @@
    "checked_ok": true,
    "count": 1,
    "first_seen": "2026-07-18",
-   "followers": 1913,
+   "followers": 1911,
    "id": "2UzZdZG4bRbqATHAfeL6Hd",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da849151cdf85da60268ca5ec3b8",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Club Music Hits",
    "names": [
     "Club Music Hits"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 241,
@@ -1102,15 +1102,15 @@
    "followers": 187,
    "id": "2aIl5GsHm3AlIGJ0XDmdNK",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da845092c66a9eae345fb2286641",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Queerlectric ⚡",
    "names": [
     "Queerlectric ⚡"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 185,
@@ -1128,28 +1128,28 @@
    "checked_ok": true,
    "count": 1,
    "first_seen": "2026-09-15",
-   "followers": 287,
+   "followers": 286,
    "id": "2fiNbEkFPp1hbCPB7YoMuG",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da845434678b12fdaad39f6f61ea",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Playlist Musica Alternativa",
    "names": [
     "Playlist Musica Alternativa"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
-     "peak": 3008,
-     "pos": 3008,
+     "peak": 3000,
+     "pos": 3000,
      "title": "Rainbow Eyes - EDM Club Mix"
     }
    ],
    "source": "Soundcharts",
    "status": "aktiv",
-   "total_tracks": 3348,
+   "total_tracks": 3349,
    "url": "https://open.spotify.com/playlist/2fiNbEkFPp1hbCPB7YoMuG",
    "verified": true
   },
@@ -1157,18 +1157,18 @@
    "checked_ok": true,
    "count": 1,
    "first_seen": "2026-07-18",
-   "followers": 2812,
+   "followers": 2811,
    "id": "2nwY8efXEbxq2bnZIIGpj9",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da847140baeb09be4d80578b49e7",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Pop Island",
    "names": [
     "Pop Island"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 343,
@@ -1186,18 +1186,18 @@
    "checked_ok": true,
    "count": 1,
    "first_seen": "2026-06-09",
-   "followers": 241,
+   "followers": 240,
    "id": "34FsH2iPXSkEDY7MgE2Nj1",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da843abbabeb87b6a1f672cbf881",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Top Radio Hits This Week",
    "names": [
     "Top Radio Hits This Week"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 390,
@@ -1218,7 +1218,7 @@
    "followers": 185,
    "followers_text": "185",
    "id": "37ZJ6FoiQFUOlmoMF377Qn",
-   "last_check": "2026-12-06",
+   "last_check": "2026-12-07",
    "name": "Pop Psychology - Take a Thrill Pill!",
    "names": [
     "Pop Psychology 🎤🎧🎸"
@@ -1231,14 +1231,14 @@
   },
   "3Bv77Nh1H3Hl0DVoDKHYA0": {
    "checked_ok": true,
-   "count": 1,
+   "count": 0,
    "first_seen": "2026-10-20",
    "followers": 110,
    "id": "3Bv77Nh1H3Hl0DVoDKHYA0",
    "image": "https://mosaic.scdn.co/640/ab67616d00001e0253789081be8d794a84d80c50ab67616d00001e02b2190491555815e27e31bbddab67616d00001e02c3aa17e7bc57f7569b111c1dab67616d00001e02cccd921833bc93cbc0fc2556",
-   "last_check": "2026-12-03",
+   "last_check": "2026-12-07",
    "last_seen": "2026-12-03",
-   "missing_since": null,
+   "missing_since": "2026-12-07",
    "name": "in buildings 1",
    "names": [
     "Blue Ipod",
@@ -1254,7 +1254,7 @@
     }
    ],
    "source": "Soundcharts",
-   "status": "aktiv",
+   "status": "entfernt",
    "total_tracks": 219,
    "url": "https://open.spotify.com/playlist/3Bv77Nh1H3Hl0DVoDKHYA0",
    "verified": true
@@ -1263,28 +1263,28 @@
    "checked_ok": true,
    "count": 1,
    "first_seen": "2026-10-14",
-   "followers": 665,
+   "followers": 670,
    "id": "3ChYAhjMajQ3dXamoTL5Hf",
    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84b867020a02d70e1155b05df1",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Synthetic Soul",
    "names": [
     "Synthetic Soul"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 1,
-     "pos": 22,
+     "pos": 21,
      "title": "Nothing Is Forever"
     }
    ],
    "source": "Soundcharts",
    "status": "aktiv",
-   "total_tracks": 31,
+   "total_tracks": 30,
    "url": "https://open.spotify.com/playlist/3ChYAhjMajQ3dXamoTL5Hf",
    "verified": true
   },
@@ -1295,7 +1295,7 @@
    "followers": 559,
    "followers_text": "559",
    "id": "3FeXviPUCaJrt6vNHhtjrv",
-   "last_check": "2026-12-06",
+   "last_check": "2026-12-07",
    "name": "Soft/Chill Vibes",
    "names": [
     "Soft Chill Vibes"
@@ -1310,28 +1310,28 @@
    "checked_ok": true,
    "count": 1,
    "first_seen": "2026-10-20",
-   "followers": 690,
+   "followers": 689,
    "id": "3HhyBb82jXA1qNxr2X6mV1",
    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84289160f1b2e7e16488d1d3bf",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Soft Chill Vibes",
    "names": [
     "Soft Chill Vibes"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 21,
-     "pos": 108,
+     "pos": 120,
      "title": "Caroline - Extended Club Mix"
     }
    ],
    "source": "Soundcharts",
    "status": "aktiv",
-   "total_tracks": 187,
+   "total_tracks": 202,
    "url": "https://open.spotify.com/playlist/3HhyBb82jXA1qNxr2X6mV1",
    "verified": true
   },
@@ -1342,15 +1342,15 @@
    "followers": 35,
    "id": "3IqKyZfZ5sVHsQeoiTAAX4",
    "image": "https://mosaic.scdn.co/640/ab67616d00001e026a3fa0ce0aaaa2cfab2d6785ab67616d00001e027ed5955250b5dca252313c05ab67616d00001e02ab7db0d395ea60774915ba24ab67616d00001e02f1d50bf1d132d736d3ea5303",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Friuli pop/rock",
    "names": [
     "Friuli pop/rock"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 2372,
@@ -1371,15 +1371,15 @@
    "followers": 21,
    "id": "3JtHacNp1AcWu3wYxoFJqd",
    "image": "https://mosaic.scdn.co/640/ab67616d00001e0220900374754fa2d02f06a9b0ab67616d00001e02673f70a4c739d0408245a1a7ab67616d00001e027c36302ceb2e3099fb9bde2aab67616d00001e0295f2c56a6619835f47904910",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "La mia playlist n. 7",
    "names": [
     "La mia playlist n. 7"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 2281,
@@ -1397,18 +1397,18 @@
    "checked_ok": true,
    "count": 1,
    "first_seen": "2026-10-12",
-   "followers": 712,
+   "followers": 711,
    "id": "3RzT8lTo0IwscApWKwPma1",
    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84e97309df1d530cc6d392ca2d",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Pop - Taylor Swift, Dua Lipa, The Weeknd, Billie Eilish, Bruno Mars, Ed Sheeran, Sabrina Carpenter",
    "names": [
     "Pop - Taylor Swift, Dua Lipa, The Weeknd, Billie Eilish, Bruno Mars, Ed Sheeran, Sabrina Carpenter"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 11,
@@ -1418,7 +1418,7 @@
    ],
    "source": "Soundcharts",
    "status": "aktiv",
-   "total_tracks": 67,
+   "total_tracks": 69,
    "url": "https://open.spotify.com/playlist/3RzT8lTo0IwscApWKwPma1",
    "verified": true
   },
@@ -1429,15 +1429,15 @@
    "followers": 314,
    "id": "3V8s80yIJ3DipGg7xhWJL4",
    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845fffa765ff34a625024d1b2c",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "SLUT POP 👄",
    "names": [
     "SLUT POP 👄"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 854,
@@ -1447,7 +1447,7 @@
    ],
    "source": "Soundcharts",
    "status": "aktiv",
-   "total_tracks": 1019,
+   "total_tracks": 1020,
    "url": "https://open.spotify.com/playlist/3V8s80yIJ3DipGg7xhWJL4",
    "verified": true
   },
@@ -1458,15 +1458,15 @@
    "followers": 1095,
    "id": "3Vl1xNZcApNyXaUcChnwCb",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da842573d5ad5b85d60b5cb49b26",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "2026 | Global Talent",
    "names": [
     "2026 | Global Talent"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 250,
@@ -1476,7 +1476,7 @@
    ],
    "source": "Soundcharts",
    "status": "aktiv",
-   "total_tracks": 806,
+   "total_tracks": 815,
    "url": "https://open.spotify.com/playlist/3Vl1xNZcApNyXaUcChnwCb",
    "verified": true
   },
@@ -1487,15 +1487,15 @@
    "followers": 35,
    "id": "3q06PPOxUcpPhv2gNksmvm",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da842c02e81a613cbd78567464ce",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Musica Indie Rock Italia",
    "names": [
     "Musica Indie Rock Italia"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 2172,
@@ -1513,18 +1513,18 @@
    "checked_ok": true,
    "count": 1,
    "first_seen": "2026-09-30",
-   "followers": 1204,
+   "followers": 1219,
    "id": "475xryiZHdpkubdYr5GZQR",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72cc1bf1ee11325ee8cae43d02e",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Middle Child Selects 🔥",
    "names": [
     "Middle Child Selects 🔥"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 117,
@@ -1545,7 +1545,7 @@
    "followers": 142,
    "followers_text": "142",
    "id": "4Elb0jdmhFjV71SbzuGwk9",
-   "last_check": "2026-12-06",
+   "last_check": "2026-12-07",
    "name": "Delicious",
    "names": [
     "Delicious Glam Edition 💎"
@@ -1560,28 +1560,28 @@
    "checked_ok": true,
    "count": 1,
    "first_seen": "2026-11-25",
-   "followers": 85,
+   "followers": 90,
    "id": "4XQ2S6BUGuSgL4zHyHpCOs",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8495524df2950300305950efcc",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Shattered Like Glass",
    "names": [
     "Shattered Like Glass"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 38,
-     "pos": 40,
+     "pos": 41,
      "title": "Nothing Is Forever"
     }
    ],
    "source": "Soundcharts",
    "status": "aktiv",
-   "total_tracks": 52,
+   "total_tracks": 53,
    "url": "https://open.spotify.com/playlist/4XQ2S6BUGuSgL4zHyHpCOs",
    "verified": true
   },
@@ -1592,15 +1592,15 @@
    "followers": 249,
    "id": "4YbEd5QIsSBJianJwYpibd",
    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da8436628bba0d1095cad3012b0b",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Settembre in Repeat",
    "names": [
     "Settembre in Repeat"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 3,
@@ -1618,18 +1618,18 @@
    "checked_ok": true,
    "count": 1,
    "first_seen": "2026-11-24",
-   "followers": 534,
+   "followers": 540,
    "id": "4fYYUt0WZvOrjCfsEUhl42",
    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da842947b1a7ffcbf8f8ea0280c0",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "BROKEN HEARTS BALLADS",
    "names": [
     "BROKEN HEARTS BALLADS"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 28,
@@ -1639,7 +1639,7 @@
    ],
    "source": "Soundcharts",
    "status": "aktiv",
-   "total_tracks": 36,
+   "total_tracks": 39,
    "url": "https://open.spotify.com/playlist/4fYYUt0WZvOrjCfsEUhl42",
    "verified": true
   },
@@ -1650,15 +1650,15 @@
    "followers": 249,
    "id": "4iUwK4QKT4CZn4tmohQ0V8",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da841454432eec02a0d3b667f7fb",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "WHEN THE LOVE REAL............",
    "names": [
     "WHEN THE LOVE REAL............"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 64,
@@ -1668,26 +1668,55 @@
    ],
    "source": "Soundcharts",
    "status": "aktiv",
-   "total_tracks": 460,
+   "total_tracks": 461,
    "url": "https://open.spotify.com/playlist/4iUwK4QKT4CZn4tmohQ0V8",
+   "verified": true
+  },
+  "4ueP38cTpUG3k4rYMYLgkX": {
+   "checked_ok": true,
+   "count": 1,
+   "first_seen": "2026-12-02",
+   "followers": 104,
+   "id": "4ueP38cTpUG3k4rYMYLgkX",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da841b93e6352807ba4a1e261988",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "missing_since": null,
+   "name": "Dreaming in Fragments",
+   "names": [
+    "Dreaming in Fragments"
+   ],
+   "pl_type": "Curators & Listeners",
+   "sc": "2026-12-07",
+   "songs": [
+    {
+     "peak": 80,
+     "pos": 83,
+     "title": "Nothing Is Forever"
+    }
+   ],
+   "source": "Soundcharts",
+   "status": "aktiv",
+   "total_tracks": 118,
+   "url": "https://open.spotify.com/playlist/4ueP38cTpUG3k4rYMYLgkX",
    "verified": true
   },
   "5AxPUWx1dFpBkGx5nQplPu": {
    "checked_ok": true,
    "count": 1,
    "first_seen": "2026-10-12",
-   "followers": 636,
+   "followers": 635,
    "id": "5AxPUWx1dFpBkGx5nQplPu",
    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da847694b91830fe13aaf1152624",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "The Comeback",
    "names": [
     "The Comeback"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 180,
@@ -1701,6 +1730,35 @@
    "url": "https://open.spotify.com/playlist/5AxPUWx1dFpBkGx5nQplPu",
    "verified": true
   },
+  "5B6UV1N1e7pbf6GaEG8heq": {
+   "checked_ok": true,
+   "count": 1,
+   "first_seen": "2026-12-03",
+   "followers": 252,
+   "id": "5B6UV1N1e7pbf6GaEG8heq",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8478ce1e449c549d8d25881e96",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "missing_since": null,
+   "name": "Night drive playlist",
+   "names": [
+    "Night drive playlist"
+   ],
+   "pl_type": "Curators & Listeners",
+   "sc": "2026-12-07",
+   "songs": [
+    {
+     "peak": 20,
+     "pos": 20,
+     "title": "Caroline"
+    }
+   ],
+   "source": "Soundcharts",
+   "status": "aktiv",
+   "total_tracks": 84,
+   "url": "https://open.spotify.com/playlist/5B6UV1N1e7pbf6GaEG8heq",
+   "verified": true
+  },
   "5KTo9nX8oP9ke97sHC02Fx": {
    "checked_ok": true,
    "count": 1,
@@ -1708,15 +1766,15 @@
    "followers": 1399,
    "id": "5KTo9nX8oP9ke97sHC02Fx",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8444ea3451fc8e2bd0901710ce",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Here Comes The Sun",
    "names": [
     "Here Comes The Sun"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 25,
@@ -1737,7 +1795,7 @@
    "followers": 138,
    "followers_text": "138",
    "id": "5KySi2zOxBnYrNnRBIGfHh",
-   "last_check": "2026-12-06",
+   "last_check": "2026-12-07",
    "name": "NEW WAVE SIGNAL",
    "names": [
     "NEW WAVE SIGNAL"
@@ -1755,15 +1813,15 @@
    "followers": 11,
    "id": "60q1adkigX9xII1tRa3qbJ",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84a9c8e4470c37fac7a986806a",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Worldwide Millennial Temporada 36",
    "names": [
     "Worldwide Millennial Temporada 36"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 18,
@@ -1784,15 +1842,15 @@
    "followers": 254,
    "id": "6A1JgRuiwBoZlssoW2L6uW",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84c2303f01387ea9288d527fc1",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Pop mix",
    "names": [
     "Pop mix"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 585,
@@ -1823,15 +1881,15 @@
    "followers": 368,
    "id": "6HReXbGOLyJ2UieOlrOCx0",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84149916f765f8cbd566d730c8",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Undiscovered Pop Music Archive",
    "names": [
     "Undiscovered Pop Music Archive"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 496,
@@ -1841,7 +1899,7 @@
    ],
    "source": "Soundcharts",
    "status": "aktiv",
-   "total_tracks": 788,
+   "total_tracks": 789,
    "url": "https://open.spotify.com/playlist/6HReXbGOLyJ2UieOlrOCx0",
    "verified": true
   },
@@ -1852,15 +1910,15 @@
    "followers": 170,
    "id": "6I2zrYYimVJDnFSl2G0BgC",
    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84fbef0880daf3f8d92540e259",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Next Fresh Music",
    "names": [
     "Next Fresh Music"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 154,
@@ -1878,18 +1936,18 @@
    "checked_ok": true,
    "count": 6,
    "first_seen": "2026-04-14",
-   "followers": 281,
+   "followers": 282,
    "id": "6I61sv26qklqomNrKcUwyP",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84c700d1e35d525fb35081f6cf",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Drive Vibes from WUHA",
    "names": [
     "Drive Vibes from WUHA"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 1,
@@ -1930,14 +1988,14 @@
   },
   "6KUdtfa3HOqFcd90qz0lII": {
    "checked_ok": true,
-   "count": 1,
+   "count": 0,
    "first_seen": "2026-11-10",
    "followers": 1348,
    "id": "6KUdtfa3HOqFcd90qz0lII",
    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84d0ac54e6e75523c40f2025f7",
-   "last_check": "2026-12-03",
+   "last_check": "2026-12-07",
    "last_seen": "2026-12-03",
-   "missing_since": null,
+   "missing_since": "2026-12-07",
    "name": "Pop Horizon",
    "names": [
     "Pop Horizon"
@@ -1952,7 +2010,7 @@
     }
    ],
    "source": "Soundcharts",
-   "status": "aktiv",
+   "status": "entfernt",
    "total_tracks": 486,
    "url": "https://open.spotify.com/playlist/6KUdtfa3HOqFcd90qz0lII",
    "verified": true
@@ -1964,15 +2022,15 @@
    "followers": 234,
    "id": "6R2qncKerXkLCsULtzJMpf",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84edce589d96f6ce630b849791",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "EDM - Electronic Dance Music*",
    "names": [
     "EDM - Electronic Dance Music*"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 65,
@@ -1990,18 +2048,18 @@
    "checked_ok": true,
    "count": 1,
    "first_seen": "2026-07-18",
-   "followers": 1768,
+   "followers": 1767,
    "id": "6TX8UrmXjeH4qYwJ2YQESk",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8406023b8d19d1f0ef8ced6914",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "International Hits",
    "names": [
     "International Hits"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 259,
@@ -2022,15 +2080,15 @@
    "followers": 121,
    "id": "6l3YZD1Xjc6zJEnnzG5xez",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84608b5e84ec2139869a7e54b8",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Edm beat",
    "names": [
     "Edm beat"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 89,
@@ -2051,30 +2109,30 @@
    "followers": 249,
    "id": "6ukiL0O1AoGEHazNDdXJZP",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da84fa86413d8d0de6bbd48a18cf",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "spotify musica gratis online",
    "names": [
     "spotify musica gratis online"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
-     "peak": 210,
-     "pos": 210,
+     "peak": 208,
+     "pos": 208,
      "title": "Caroline"
     },
     {
-     "peak": 908,
-     "pos": 908,
+     "peak": 905,
+     "pos": 905,
      "title": "Nothing Is Forever"
     }
    ],
    "source": "Soundcharts",
    "status": "aktiv",
-   "total_tracks": 952,
+   "total_tracks": 951,
    "url": "https://open.spotify.com/playlist/6ukiL0O1AoGEHazNDdXJZP",
    "verified": true
   },
@@ -2085,15 +2143,15 @@
    "followers": 1284,
    "id": "78uWRN20Qfpl5qIRQ51pIy",
    "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da845551589b4190a25255f803d9",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Dance-Popdance-Dancehall",
    "names": [
     "Dance-Popdance-Dancehall"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 466,
@@ -2108,7 +2166,7 @@
    ],
    "source": "Soundcharts",
    "status": "aktiv",
-   "total_tracks": 2717,
+   "total_tracks": 2745,
    "url": "https://open.spotify.com/playlist/78uWRN20Qfpl5qIRQ51pIy",
    "verified": true
   },
@@ -2119,30 +2177,30 @@
    "followers": 585,
    "id": "7eUxBxls8Gi6i7G7BkBB7b",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8492728e97dc0a75f814db0812",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "luna park songs",
    "names": [
     "luna park songs"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
-     "peak": 1140,
-     "pos": 1140,
+     "peak": 1138,
+     "pos": 1138,
      "title": "Caroline"
     },
     {
-     "peak": 1551,
-     "pos": 1551,
+     "peak": 1549,
+     "pos": 1549,
      "title": "Nothing Is Forever"
     }
    ],
    "source": "Soundcharts",
    "status": "aktiv",
-   "total_tracks": 1962,
+   "total_tracks": 1976,
    "url": "https://open.spotify.com/playlist/7eUxBxls8Gi6i7G7BkBB7b",
    "verified": true
   },
@@ -2150,19 +2208,19 @@
    "checked_ok": true,
    "count": 1,
    "first_seen": "2026-11-24",
-   "followers": 1996,
+   "followers": 1998,
    "followers_text": "2.00K",
    "id": "7sOSPbaRLSkgrGTLnPnLIP",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72c227a2382e9c266ad1138d085",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "New Music",
    "names": [
     "New Music"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 91,
@@ -2172,7 +2230,7 @@
    ],
    "source": "Soundcharts",
    "status": "aktiv",
-   "total_tracks": 168,
+   "total_tracks": 193,
    "url": "https://open.spotify.com/playlist/7sOSPbaRLSkgrGTLnPnLIP",
    "verified": true
   },
@@ -2180,18 +2238,18 @@
    "checked_ok": true,
    "count": 1,
    "first_seen": "2025-09-17",
-   "followers": 389,
+   "followers": 388,
    "id": "7v5yiwpGzBflfFosZjNUD8",
    "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8434c514040e00eae20d54f9b9",
-   "last_check": "2026-12-03",
-   "last_seen": "2026-12-03",
+   "last_check": "2026-12-07",
+   "last_seen": "2026-12-07",
    "missing_since": null,
    "name": "Todo EDM",
    "names": [
     "Todo EDM"
    ],
    "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
+   "sc": "2026-12-07",
    "songs": [
     {
      "peak": 753,
@@ -2305,12 +2363,12 @@
   }
  ],
  "soundcharts": true,
- "soundcharts_date": "2026-12-03",
+ "soundcharts_date": "2026-12-07",
  "spotify_api": true,
  "summary": {
-  "followers": 37847,
-  "playlists": 66,
-  "songs": 81
+  "followers": 35951,
+  "playlists": 65,
+  "songs": 80
  },
- "updated": "2026-12-06T05:22+00:00"
+ "updated": "2026-12-07T05:35+00:00"
 }
