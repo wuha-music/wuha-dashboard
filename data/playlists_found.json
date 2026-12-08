@@ -1,7 +1,7 @@
 {
  "log": [
   "Gmail: 61 Mails mit Label „Playlist Sub“, davon neu: 0",
-  "Soundcharts: 65 Playlists mit WUHA · Rest-Kontingent 989",
+  "Soundcharts: heute keine Abfrage (nur Mo, Do; letzte: 2026-12-07).",
   "Spotify-API: Playlist-Inhalte gesperrt (403) – prüfe über Spotify-Einbettung (erste 100 Titel).",
   "Indie Pop: nur die ersten 100 Titel prüfbar, WUHA dort nicht dabei.",
   "Beauty of Synth & Rock: nur die ersten 100 Titel prüfbar, WUHA dort nicht dabei.",
@@ -136,37 +136,6 @@
    "status": "aktiv",
    "total_tracks": 688,
    "url": "https://open.spotify.com/playlist/02UAatyNI04LXDMWkVjcWC",
-   "verified": true
-  },
-  "04m26uaakUgjTe8rdxuF02": {
-   "checked_ok": true,
-   "count": 0,
-   "first_seen": "2026-12-02",
-   "followers": 841,
-   "followers_text": "841",
-   "id": "04m26uaakUgjTe8rdxuF02",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000d72c1a5a28b6d481e13ceefb9f16",
-   "last_check": "2026-12-07",
-   "last_seen": "2026-12-03",
-   "missing_since": "2026-12-07",
-   "name": "Joyful Jams - R&B | HIP  HOP | ELECTRONIC / EDM | POP |",
-   "names": [
-    "Joyful Jams - R&B | HIP  HOP | ELECTRONIC / EDM | POP |",
-    "Joyful Jams - R&B | HIP HOP | ELECTRONIC / EDM | POP |"
-   ],
-   "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
-   "songs": [
-    {
-     "peak": 40,
-     "pos": 40,
-     "title": "Losing My Shape"
-    }
-   ],
-   "source": "Soundcharts",
-   "status": "entfernt",
-   "total_tracks": 47,
-   "url": "https://open.spotify.com/playlist/04m26uaakUgjTe8rdxuF02",
    "verified": true
   },
   "0A9UO64gbX7F1YzHsb5xPh": {
@@ -641,7 +610,7 @@
    "followers": 642,
    "followers_text": "642",
    "id": "1CqYaN9Iv3NmsizW6Z4cFd",
-   "last_check": "2026-12-07",
+   "last_check": "2026-12-08",
    "name": "Indie Pop",
    "names": [
     "Indie Pop"
@@ -834,7 +803,7 @@
    "first_seen": "2026-07-19",
    "followers": null,
    "id": "1YmZnOsxn3cyDArHtrxXyM",
-   "last_check": "2026-12-07",
+   "last_check": "2026-12-08",
    "name": "Beauty of Synth & Rock",
    "names": [
     "Beauty of Synth & Rock"
@@ -997,7 +966,7 @@
    "followers": 375,
    "followers_text": "375",
    "id": "2MhOSkXEtTzjEqkKZEHGFD",
-   "last_check": "2026-12-07",
+   "last_check": "2026-12-08",
    "name": "Car Radio Vibes",
    "names": [
     "Car Radio Vibes"
@@ -1218,7 +1187,7 @@
    "followers": 185,
    "followers_text": "185",
    "id": "37ZJ6FoiQFUOlmoMF377Qn",
-   "last_check": "2026-12-07",
+   "last_check": "2026-12-08",
    "name": "Pop Psychology - Take a Thrill Pill!",
    "names": [
     "Pop Psychology 🎤🎧🎸"
@@ -1228,36 +1197,6 @@
    "total_tracks": 100,
    "url": "https://open.spotify.com/playlist/37ZJ6FoiQFUOlmoMF377Qn",
    "verified": false
-  },
-  "3Bv77Nh1H3Hl0DVoDKHYA0": {
-   "checked_ok": true,
-   "count": 0,
-   "first_seen": "2026-10-20",
-   "followers": 110,
-   "id": "3Bv77Nh1H3Hl0DVoDKHYA0",
-   "image": "https://mosaic.scdn.co/640/ab67616d00001e0253789081be8d794a84d80c50ab67616d00001e02b2190491555815e27e31bbddab67616d00001e02c3aa17e7bc57f7569b111c1dab67616d00001e02cccd921833bc93cbc0fc2556",
-   "last_check": "2026-12-07",
-   "last_seen": "2026-12-03",
-   "missing_since": "2026-12-07",
-   "name": "in buildings 1",
-   "names": [
-    "Blue Ipod",
-    "in buildings 1"
-   ],
-   "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
-   "songs": [
-    {
-     "peak": 4,
-     "pos": 4,
-     "title": "Losing My Shape"
-    }
-   ],
-   "source": "Soundcharts",
-   "status": "entfernt",
-   "total_tracks": 219,
-   "url": "https://open.spotify.com/playlist/3Bv77Nh1H3Hl0DVoDKHYA0",
-   "verified": true
   },
   "3ChYAhjMajQ3dXamoTL5Hf": {
    "checked_ok": true,
@@ -1295,7 +1234,7 @@
    "followers": 559,
    "followers_text": "559",
    "id": "3FeXviPUCaJrt6vNHhtjrv",
-   "last_check": "2026-12-07",
+   "last_check": "2026-12-08",
    "name": "Soft/Chill Vibes",
    "names": [
     "Soft Chill Vibes"
@@ -1545,7 +1484,7 @@
    "followers": 142,
    "followers_text": "142",
    "id": "4Elb0jdmhFjV71SbzuGwk9",
-   "last_check": "2026-12-07",
+   "last_check": "2026-12-08",
    "name": "Delicious",
    "names": [
     "Delicious Glam Edition 💎"
@@ -1795,7 +1734,7 @@
    "followers": 138,
    "followers_text": "138",
    "id": "5KySi2zOxBnYrNnRBIGfHh",
-   "last_check": "2026-12-07",
+   "last_check": "2026-12-08",
    "name": "NEW WAVE SIGNAL",
    "names": [
     "NEW WAVE SIGNAL"
@@ -1984,35 +1923,6 @@
    "status": "aktiv",
    "total_tracks": 104,
    "url": "https://open.spotify.com/playlist/6I61sv26qklqomNrKcUwyP",
-   "verified": true
-  },
-  "6KUdtfa3HOqFcd90qz0lII": {
-   "checked_ok": true,
-   "count": 0,
-   "first_seen": "2026-11-10",
-   "followers": 1348,
-   "id": "6KUdtfa3HOqFcd90qz0lII",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84d0ac54e6e75523c40f2025f7",
-   "last_check": "2026-12-07",
-   "last_seen": "2026-12-03",
-   "missing_since": "2026-12-07",
-   "name": "Pop Horizon",
-   "names": [
-    "Pop Horizon"
-   ],
-   "pl_type": "Curators & Listeners",
-   "sc": "2026-12-03",
-   "songs": [
-    {
-     "peak": 341,
-     "pos": 341,
-     "title": "Nothing Is Forever"
-    }
-   ],
-   "source": "Soundcharts",
-   "status": "entfernt",
-   "total_tracks": 486,
-   "url": "https://open.spotify.com/playlist/6KUdtfa3HOqFcd90qz0lII",
    "verified": true
   },
   "6R2qncKerXkLCsULtzJMpf": {
@@ -2266,6 +2176,30 @@
  },
  "removed": [
   {
+   "name": "Pop Horizon",
+   "removed": "2026-12-08",
+   "songs": [
+    "Nothing Is Forever"
+   ],
+   "url": "https://open.spotify.com/playlist/6KUdtfa3HOqFcd90qz0lII"
+  },
+  {
+   "name": "in buildings 1",
+   "removed": "2026-12-08",
+   "songs": [
+    "Losing My Shape"
+   ],
+   "url": "https://open.spotify.com/playlist/3Bv77Nh1H3Hl0DVoDKHYA0"
+  },
+  {
+   "name": "Joyful Jams - R&B | HIP  HOP | ELECTRONIC / EDM | POP |",
+   "removed": "2026-12-08",
+   "songs": [
+    "Losing My Shape"
+   ],
+   "url": "https://open.spotify.com/playlist/04m26uaakUgjTe8rdxuF02"
+  },
+  {
    "name": "Pop Hits Daily",
    "removed": "2026-12-01",
    "songs": [
@@ -2370,5 +2304,5 @@
   "playlists": 65,
   "songs": 80
  },
- "updated": "2026-12-07T05:35+00:00"
+ "updated": "2026-12-08T05:23+00:00"
 }
