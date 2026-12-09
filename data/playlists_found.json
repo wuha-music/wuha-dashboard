@@ -1,15 +1,7 @@
 {
  "log": [
   "Gmail: 61 Mails mit Label „Playlist Sub“, davon neu: 0",
-  "Soundcharts: heute keine Abfrage (nur Mo, Do; letzte: 2026-12-07).",
-  "Spotify-API: Playlist-Inhalte gesperrt (403) – prüfe über Spotify-Einbettung (erste 100 Titel).",
-  "Indie Pop: nur die ersten 100 Titel prüfbar, WUHA dort nicht dabei.",
-  "Beauty of Synth & Rock: nur die ersten 100 Titel prüfbar, WUHA dort nicht dabei.",
-  "Car Radio Vibes: nur die ersten 100 Titel prüfbar, WUHA dort nicht dabei.",
-  "Pop Psychology - Take a Thrill Pill!: nur die ersten 100 Titel prüfbar, WUHA dort nicht dabei.",
-  "Soft/Chill Vibes: nur die ersten 100 Titel prüfbar, WUHA dort nicht dabei.",
-  "Delicious: nur die ersten 100 Titel prüfbar, WUHA dort nicht dabei.",
-  "NEW WAVE SIGNAL: nur die ersten 100 Titel prüfbar, WUHA dort nicht dabei."
+  "Soundcharts: heute keine Abfrage (nur Mo, Do; letzte: 2026-12-07)."
  ],
  "mails_seen": [
   "1825321852762272607",
@@ -603,24 +595,6 @@
    "url": "https://open.spotify.com/playlist/19nc440mgBE9HqWKiTYjl2",
    "verified": true
   },
-  "1CqYaN9Iv3NmsizW6Z4cFd": {
-   "checked_ok": false,
-   "curator": "SteveKing",
-   "first_seen": "2026-06-26",
-   "followers": 642,
-   "followers_text": "642",
-   "id": "1CqYaN9Iv3NmsizW6Z4cFd",
-   "last_check": "2026-12-08",
-   "name": "Indie Pop",
-   "names": [
-    "Indie Pop"
-   ],
-   "source": "Soundcharts",
-   "status": "teilweise",
-   "total_tracks": 100,
-   "url": "https://open.spotify.com/playlist/1CqYaN9Iv3NmsizW6Z4cFd",
-   "verified": false
-  },
   "1FDGE3uBOys5bOHqvVAuhk": {
    "checked_ok": true,
    "count": 1,
@@ -797,23 +771,6 @@
    "url": "https://open.spotify.com/playlist/1VFRkHaKkqSvvnsTfrM3k3",
    "verified": true
   },
-  "1YmZnOsxn3cyDArHtrxXyM": {
-   "checked_ok": false,
-   "curator": "AZ Studio Records",
-   "first_seen": "2026-07-19",
-   "followers": null,
-   "id": "1YmZnOsxn3cyDArHtrxXyM",
-   "last_check": "2026-12-08",
-   "name": "Beauty of Synth & Rock",
-   "names": [
-    "Beauty of Synth & Rock"
-   ],
-   "source": "SubmitHub",
-   "status": "teilweise",
-   "total_tracks": 100,
-   "url": "https://open.spotify.com/playlist/1YmZnOsxn3cyDArHtrxXyM",
-   "verified": false
-  },
   "1iYqy7MBoFUI8tcYzyafs9": {
    "checked_ok": true,
    "count": 1,
@@ -958,24 +915,6 @@
    "total_tracks": 548,
    "url": "https://open.spotify.com/playlist/2L3X6HRFG8JQSKUkHf9vLj",
    "verified": true
-  },
-  "2MhOSkXEtTzjEqkKZEHGFD": {
-   "checked_ok": false,
-   "curator": "Delyrium",
-   "first_seen": "2026-07-13",
-   "followers": 375,
-   "followers_text": "375",
-   "id": "2MhOSkXEtTzjEqkKZEHGFD",
-   "last_check": "2026-12-08",
-   "name": "Car Radio Vibes",
-   "names": [
-    "Car Radio Vibes"
-   ],
-   "source": "Soundcharts",
-   "status": "teilweise",
-   "total_tracks": 100,
-   "url": "https://open.spotify.com/playlist/2MhOSkXEtTzjEqkKZEHGFD",
-   "verified": false
   },
   "2Q0TBSb9oUyp38i7fBvaxJ": {
    "checked_ok": true,
@@ -1180,24 +1119,6 @@
    "url": "https://open.spotify.com/playlist/34FsH2iPXSkEDY7MgE2Nj1",
    "verified": true
   },
-  "37ZJ6FoiQFUOlmoMF377Qn": {
-   "checked_ok": false,
-   "curator": "Laurelanne  (laurelanne.media)",
-   "first_seen": "2026-07-23",
-   "followers": 185,
-   "followers_text": "185",
-   "id": "37ZJ6FoiQFUOlmoMF377Qn",
-   "last_check": "2026-12-08",
-   "name": "Pop Psychology - Take a Thrill Pill!",
-   "names": [
-    "Pop Psychology 🎤🎧🎸"
-   ],
-   "source": "SubmitHub",
-   "status": "teilweise",
-   "total_tracks": 100,
-   "url": "https://open.spotify.com/playlist/37ZJ6FoiQFUOlmoMF377Qn",
-   "verified": false
-  },
   "3ChYAhjMajQ3dXamoTL5Hf": {
    "checked_ok": true,
    "count": 1,
@@ -1226,24 +1147,6 @@
    "total_tracks": 30,
    "url": "https://open.spotify.com/playlist/3ChYAhjMajQ3dXamoTL5Hf",
    "verified": true
-  },
-  "3FeXviPUCaJrt6vNHhtjrv": {
-   "checked_ok": false,
-   "curator": "Ant Young",
-   "first_seen": "2026-10-20",
-   "followers": 559,
-   "followers_text": "559",
-   "id": "3FeXviPUCaJrt6vNHhtjrv",
-   "last_check": "2026-12-08",
-   "name": "Soft/Chill Vibes",
-   "names": [
-    "Soft Chill Vibes"
-   ],
-   "source": "Soundcharts",
-   "status": "teilweise",
-   "total_tracks": 100,
-   "url": "https://open.spotify.com/playlist/3FeXviPUCaJrt6vNHhtjrv",
-   "verified": false
   },
   "3HhyBb82jXA1qNxr2X6mV1": {
    "checked_ok": true,
@@ -1477,24 +1380,6 @@
    "url": "https://open.spotify.com/playlist/475xryiZHdpkubdYr5GZQR",
    "verified": true
   },
-  "4Elb0jdmhFjV71SbzuGwk9": {
-   "checked_ok": false,
-   "curator": "Andrea_SV",
-   "first_seen": "2026-09-11",
-   "followers": 142,
-   "followers_text": "142",
-   "id": "4Elb0jdmhFjV71SbzuGwk9",
-   "last_check": "2026-12-08",
-   "name": "Delicious",
-   "names": [
-    "Delicious Glam Edition 💎"
-   ],
-   "source": "Soundcharts",
-   "status": "teilweise",
-   "total_tracks": 100,
-   "url": "https://open.spotify.com/playlist/4Elb0jdmhFjV71SbzuGwk9",
-   "verified": false
-  },
   "4XQ2S6BUGuSgL4zHyHpCOs": {
    "checked_ok": true,
    "count": 1,
@@ -1726,24 +1611,6 @@
    "total_tracks": 472,
    "url": "https://open.spotify.com/playlist/5KTo9nX8oP9ke97sHC02Fx",
    "verified": true
-  },
-  "5KySi2zOxBnYrNnRBIGfHh": {
-   "checked_ok": false,
-   "curator": "Culema",
-   "first_seen": "2026-09-22",
-   "followers": 138,
-   "followers_text": "138",
-   "id": "5KySi2zOxBnYrNnRBIGfHh",
-   "last_check": "2026-12-08",
-   "name": "NEW WAVE SIGNAL",
-   "names": [
-    "NEW WAVE SIGNAL"
-   ],
-   "source": "Soundcharts",
-   "status": "teilweise",
-   "total_tracks": 100,
-   "url": "https://open.spotify.com/playlist/5KySi2zOxBnYrNnRBIGfHh",
-   "verified": false
   },
   "60q1adkigX9xII1tRa3qbJ": {
    "checked_ok": true,
@@ -2304,5 +2171,5 @@
   "playlists": 65,
   "songs": 80
  },
- "updated": "2026-12-08T05:23+00:00"
+ "updated": "2026-12-09T05:56+00:00"
 }
