@@ -76,7 +76,7 @@
   ],
   "source": "songs_1790726364_2015-06-30_2026-11-30.csv",
   "stand": "2026-11-30",
-  "updated": "2026-12-10"
+  "updated": "2026-12-11"
  },
  "apple_daily": {},
  "apple_totals": {
@@ -1062,8 +1062,8 @@
   "Meta: Seite 'WUHA' über Personen-Token gefunden",
   "Spotify-Import: 0-soundcharts-followers.csv (3 Tage)",
   "Spotify-Import: WUHA-audience-timeline.csv (1056 Tage)",
-  "Google Analytics: 75 Tage geladen",
-  "Google Analytics: Länder für 74 Tage geladen",
+  "Google Analytics: 74 Tage geladen",
+  "Google Analytics: Länder für 73 Tage geladen",
   "Apple-Import: songs_1790726364_2015-06-30_2026-11-30.csv (8 Songs, Spalten: Titel, Wiedergaben, Durchschn. Hörer:innen pro Tag, Shazam-Anzahl, Radio Spins, Käufe)"
  ],
  "playlists": {
@@ -1074,7 +1074,7 @@
   ],
   "rows": [],
   "source": "playlists_manuell.csv",
-  "updated": "2026-12-10"
+  "updated": "2026-12-11"
  },
  "snapshots": {
   "2026-11-08": {
@@ -2327,6 +2327,46 @@
     "profile_views": 1,
     "reach": 8,
     "views": 14
+   },
+   "soundcloud": {
+    "followers": 55,
+    "tracks": 7
+   },
+   "tiktok": {
+    "followers": 106,
+    "likes": 543,
+    "videos": 47
+   },
+   "whatsapp": {
+    "followers": 7
+   },
+   "youtube": {
+    "followers": 11,
+    "videos": 22,
+    "views_total": 4688
+   }
+  },
+  "2026-12-11": {
+   "bandsintown": {
+    "events": 0,
+    "followers": 32
+   },
+   "deezer": {
+    "albums": 7,
+    "followers": 0
+   },
+   "facebook": {
+    "followers": 1161,
+    "likes": 1161,
+    "reach": 12,
+    "views": 49
+   },
+   "instagram": {
+    "followers": 80,
+    "posts": 52,
+    "profile_views": 1,
+    "reach": 2,
+    "views": 3
    },
    "soundcloud": {
     "followers": 55,
@@ -7629,5 +7669,5 @@
    "streams": 17
   }
  },
- "updated": "2026-12-10T20:49+00:00"
+ "updated": "2026-12-11T21:55+00:00"
 }
