@@ -1,7 +1,7 @@
 {
  "log": [
   "Gmail: 61 Mails mit Label „Playlist Sub“, davon neu: 0",
-  "Soundcharts: 64 Playlists mit WUHA · Rest-Kontingent 988"
+  "Soundcharts: heute keine Abfrage (nur Mo, Do; letzte: 2026-12-10)."
  ],
  "mails_seen": [
   "1825321852762272607",
@@ -769,35 +769,6 @@
    "status": "aktiv",
    "total_tracks": 247,
    "url": "https://open.spotify.com/playlist/1VFRkHaKkqSvvnsTfrM3k3",
-   "verified": true
-  },
-  "1iYqy7MBoFUI8tcYzyafs9": {
-   "checked_ok": true,
-   "count": 0,
-   "first_seen": "2025-07-12",
-   "followers": 170,
-   "id": "1iYqy7MBoFUI8tcYzyafs9",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da843a31023d6fe2468a22979467",
-   "last_check": "2026-12-10",
-   "last_seen": "2026-12-07",
-   "missing_since": "2026-12-10",
-   "name": "Best of Pop",
-   "names": [
-    "Best of Pop"
-   ],
-   "pl_type": "Curators & Listeners",
-   "sc": "2026-12-07",
-   "songs": [
-    {
-     "peak": 791,
-     "pos": 791,
-     "title": "Caroline - Extended Club Mix"
-    }
-   ],
-   "source": "Soundcharts",
-   "status": "entfernt",
-   "total_tracks": 797,
-   "url": "https://open.spotify.com/playlist/1iYqy7MBoFUI8tcYzyafs9",
    "verified": true
   },
   "1vjfA6wxFVLjq5NfcpZeqh": {
@@ -2043,6 +2014,14 @@
  },
  "removed": [
   {
+   "name": "Best of Pop",
+   "removed": "2026-12-11",
+   "songs": [
+    "Caroline - Extended Club Mix"
+   ],
+   "url": "https://open.spotify.com/playlist/1iYqy7MBoFUI8tcYzyafs9"
+  },
+  {
    "name": "Pop Horizon",
    "removed": "2026-12-08",
    "songs": [
@@ -2171,5 +2150,5 @@
   "playlists": 64,
   "songs": 79
  },
- "updated": "2026-12-10T19:49+00:00"
+ "updated": "2026-12-11T20:59+00:00"
 }
