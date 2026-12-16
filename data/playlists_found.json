@@ -1,7 +1,7 @@
 {
  "log": [
   "Gmail: 61 Mails mit Label „Playlist Sub“, davon neu: 0",
-  "Soundcharts: 63 Playlists mit WUHA · Rest-Kontingent 987"
+  "Soundcharts: heute keine Abfrage (nur Mo, Do; letzte: 2026-12-14)."
  ],
  "mails_seen": [
   "1825321852762272607",
@@ -593,36 +593,6 @@
    "status": "aktiv",
    "total_tracks": 73,
    "url": "https://open.spotify.com/playlist/19nc440mgBE9HqWKiTYjl2",
-   "verified": true
-  },
-  "1FDGE3uBOys5bOHqvVAuhk": {
-   "checked_ok": true,
-   "count": 0,
-   "first_seen": "2026-11-11",
-   "followers": 422,
-   "followers_text": "380",
-   "id": "1FDGE3uBOys5bOHqvVAuhk",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84785004826e47e8ae265a2b44",
-   "last_check": "2026-12-14",
-   "last_seen": "2026-12-10",
-   "missing_since": "2026-12-14",
-   "name": "Dreampop and Shoegaze 2026",
-   "names": [
-    "Dreampop and Shoegaze 2026"
-   ],
-   "pl_type": "Curators & Listeners",
-   "sc": "2026-12-10",
-   "songs": [
-    {
-     "peak": 141,
-     "pos": 141,
-     "title": "Nothing Is Forever"
-    }
-   ],
-   "source": "Soundcharts",
-   "status": "entfernt",
-   "total_tracks": 232,
-   "url": "https://open.spotify.com/playlist/1FDGE3uBOys5bOHqvVAuhk",
    "verified": true
   },
   "1MWIOdBGzrRz5f5fCv1qbT": {
@@ -2014,6 +1984,14 @@
  },
  "removed": [
   {
+   "name": "Dreampop and Shoegaze 2026",
+   "removed": "2026-12-16",
+   "songs": [
+    "Nothing Is Forever"
+   ],
+   "url": "https://open.spotify.com/playlist/1FDGE3uBOys5bOHqvVAuhk"
+  },
+  {
    "name": "Best of Pop",
    "removed": "2026-12-11",
    "songs": [
@@ -2150,5 +2128,5 @@
   "playlists": 63,
   "songs": 78
  },
- "updated": "2026-12-14T21:02+00:00"
+ "updated": "2026-12-16T00:28+00:00"
 }
