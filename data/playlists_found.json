@@ -1,7 +1,7 @@
 {
  "log": [
-  "Gmail: 61 Mails mit Label „Playlist Sub“, davon neu: 0",
-  "Soundcharts: 61 Playlists mit WUHA · Rest-Kontingent 986"
+  "Gmail: 62 Mails mit Label „Playlist Sub“, davon neu: 1",
+  "Soundcharts: heute keine Abfrage (nur Mo, Do; letzte: 2026-12-17)."
  ],
  "mails_seen": [
   "1825321852762272607",
@@ -65,9 +65,20 @@
   "1882737167024534973",
   "1882742831434576673",
   "1883190157639570100",
-  "1883458142385531324"
+  "1883458142385531324",
+  "1884826526960405921"
  ],
- "pending": {},
+ "pending": {
+  "how does it feel": {
+   "first_seen": "2026-12-17",
+   "followers_text": "132",
+   "name": "How does it feel?",
+   "songs": [
+    "Rainbow Eyes"
+   ],
+   "source": "Soundcharts"
+  }
+ },
  "playlists": {
   "00Z3lJVPuxnUGJsyBpYyWs": {
    "checked_ok": true,
@@ -1321,35 +1332,6 @@
    "url": "https://open.spotify.com/playlist/475xryiZHdpkubdYr5GZQR",
    "verified": true
   },
-  "4XQ2S6BUGuSgL4zHyHpCOs": {
-   "checked_ok": true,
-   "count": 0,
-   "first_seen": "2026-11-25",
-   "followers": 100,
-   "id": "4XQ2S6BUGuSgL4zHyHpCOs",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8495524df2950300305950efcc",
-   "last_check": "2026-12-17",
-   "last_seen": "2026-12-14",
-   "missing_since": "2026-12-17",
-   "name": "Shattered Like Glass",
-   "names": [
-    "Shattered Like Glass"
-   ],
-   "pl_type": "Curators & Listeners",
-   "sc": "2026-12-14",
-   "songs": [
-    {
-     "peak": 38,
-     "pos": 41,
-     "title": "Nothing Is Forever"
-    }
-   ],
-   "source": "Soundcharts",
-   "status": "entfernt",
-   "total_tracks": 57,
-   "url": "https://open.spotify.com/playlist/4XQ2S6BUGuSgL4zHyHpCOs",
-   "verified": true
-  },
   "4YbEd5QIsSBJianJwYpibd": {
    "checked_ok": true,
    "count": 1,
@@ -1493,35 +1475,6 @@
    "status": "aktiv",
    "total_tracks": 424,
    "url": "https://open.spotify.com/playlist/5AxPUWx1dFpBkGx5nQplPu",
-   "verified": true
-  },
-  "5B6UV1N1e7pbf6GaEG8heq": {
-   "checked_ok": true,
-   "count": 0,
-   "first_seen": "2026-12-03",
-   "followers": 252,
-   "id": "5B6UV1N1e7pbf6GaEG8heq",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab67706c0000da8478ce1e449c549d8d25881e96",
-   "last_check": "2026-12-17",
-   "last_seen": "2026-12-14",
-   "missing_since": "2026-12-17",
-   "name": "Night drive playlist",
-   "names": [
-    "Night drive playlist"
-   ],
-   "pl_type": "Curators & Listeners",
-   "sc": "2026-12-14",
-   "songs": [
-    {
-     "peak": 20,
-     "pos": 20,
-     "title": "Caroline"
-    }
-   ],
-   "source": "Soundcharts",
-   "status": "entfernt",
-   "total_tracks": 100,
-   "url": "https://open.spotify.com/playlist/5B6UV1N1e7pbf6GaEG8heq",
    "verified": true
   },
   "5KTo9nX8oP9ke97sHC02Fx": {
@@ -1984,6 +1937,22 @@
  },
  "removed": [
   {
+   "name": "Night drive playlist",
+   "removed": "2026-12-18",
+   "songs": [
+    "Caroline"
+   ],
+   "url": "https://open.spotify.com/playlist/5B6UV1N1e7pbf6GaEG8heq"
+  },
+  {
+   "name": "Shattered Like Glass",
+   "removed": "2026-12-18",
+   "songs": [
+    "Nothing Is Forever"
+   ],
+   "url": "https://open.spotify.com/playlist/4XQ2S6BUGuSgL4zHyHpCOs"
+  },
+  {
    "name": "Dreampop and Shoegaze 2026",
    "removed": "2026-12-16",
    "songs": [
@@ -2128,5 +2097,5 @@
   "playlists": 61,
   "songs": 76
  },
- "updated": "2026-12-17T11:01+00:00"
+ "updated": "2026-12-18T10:37+00:00"
 }
