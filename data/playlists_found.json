@@ -1,6 +1,6 @@
 {
  "log": [
-  "Gmail: 62 Mails mit Label „Playlist Sub“, davon neu: 1",
+  "Gmail: 62 Mails mit Label „Playlist Sub“, davon neu: 0",
   "Soundcharts: heute keine Abfrage (nur Mo, Do; letzte: 2026-12-17)."
  ],
  "mails_seen": [
@@ -2097,5 +2097,5 @@
   "playlists": 61,
   "songs": 76
  },
- "updated": "2026-12-18T10:37+00:00"
+ "updated": "2026-12-19T10:07+00:00"
 }
