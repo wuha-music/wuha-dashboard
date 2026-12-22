@@ -76,7 +76,7 @@
   ],
   "source": "songs_1790726364_2015-06-30_2026-11-30.csv",
   "stand": "2026-11-30",
-  "updated": "2026-12-21"
+  "updated": "2026-12-22"
  },
  "apple_daily": {},
  "apple_totals": {
@@ -491,6 +491,10 @@
   "2026-12-20": {
    "Austria": 2,
    "China": 1
+  },
+  "2026-12-21": {
+   "China": 1,
+   "Singapore": 1
   }
  },
  "ga4_daily": {
@@ -1135,6 +1139,12 @@
    "sessions": 3,
    "users": 3,
    "views": 4
+  },
+  "2026-12-21": {
+   "new_users": 2,
+   "sessions": 2,
+   "users": 2,
+   "views": 2
   }
  },
  "log": [
@@ -1153,7 +1163,7 @@
   ],
   "rows": [],
   "source": "playlists_manuell.csv",
-  "updated": "2026-12-21"
+  "updated": "2026-12-22"
  },
  "snapshots": {
   "2026-11-08": {
@@ -2815,6 +2825,46 @@
     "followers": 109,
     "likes": 552,
     "videos": 52
+   },
+   "whatsapp": {
+    "followers": 7
+   },
+   "youtube": {
+    "followers": 11,
+    "videos": 22,
+    "views_total": 4688
+   }
+  },
+  "2026-12-22": {
+   "bandsintown": {
+    "events": 0,
+    "followers": 32
+   },
+   "deezer": {
+    "albums": 7,
+    "followers": 0
+   },
+   "facebook": {
+    "followers": 1157,
+    "likes": 1157,
+    "reach": 47,
+    "views": 125
+   },
+   "instagram": {
+    "followers": 79,
+    "posts": 57,
+    "profile_views": 2,
+    "reach": 136,
+    "views": 152
+   },
+   "soundcloud": {
+    "followers": 55,
+    "tracks": 7
+   },
+   "tiktok": {
+    "followers": 109,
+    "likes": 556,
+    "videos": 54
    },
    "whatsapp": {
     "followers": 7
@@ -8108,5 +8158,5 @@
    "streams": 17
   }
  },
- "updated": "2026-12-21T12:55+00:00"
+ "updated": "2026-12-22T12:38+00:00"
 }
