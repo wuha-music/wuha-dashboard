@@ -1,7 +1,7 @@
 {
  "log": [
   "Gmail: 62 Mails mit Label „Playlist Sub“, davon neu: 0",
-  "Soundcharts: 61 Playlists mit WUHA · Rest-Kontingent 985"
+  "Soundcharts: heute keine Abfrage (nur Mo, Do; letzte: 2026-12-21)."
  ],
  "mails_seen": [
   "1825321852762272607",
@@ -1207,35 +1207,6 @@
    "url": "https://open.spotify.com/playlist/3JtHacNp1AcWu3wYxoFJqd",
    "verified": true
   },
-  "3RzT8lTo0IwscApWKwPma1": {
-   "checked_ok": true,
-   "count": 0,
-   "first_seen": "2026-10-12",
-   "followers": 712,
-   "id": "3RzT8lTo0IwscApWKwPma1",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab67706c0000da84e97309df1d530cc6d392ca2d",
-   "last_check": "2026-12-21",
-   "last_seen": "2026-12-17",
-   "missing_since": "2026-12-21",
-   "name": "Pop - Taylor Swift, Dua Lipa, The Weeknd, Billie Eilish, Bruno Mars, Ed Sheeran, Sabrina Carpenter",
-   "names": [
-    "Pop - Taylor Swift, Dua Lipa, The Weeknd, Billie Eilish, Bruno Mars, Ed Sheeran, Sabrina Carpenter"
-   ],
-   "pl_type": "Curators & Listeners",
-   "sc": "2026-12-17",
-   "songs": [
-    {
-     "peak": 11,
-     "pos": 100,
-     "title": "Losing My Shape"
-    }
-   ],
-   "source": "Soundcharts",
-   "status": "entfernt",
-   "total_tracks": 123,
-   "url": "https://open.spotify.com/playlist/3RzT8lTo0IwscApWKwPma1",
-   "verified": true
-  },
   "3V8s80yIJ3DipGg7xhWJL4": {
    "checked_ok": true,
    "count": 1,
@@ -1957,6 +1928,14 @@
  },
  "removed": [
   {
+   "name": "Pop - Taylor Swift, Dua Lipa, The Weeknd, Billie Eilish, Bruno Mars, Ed Sheeran, Sabrina Carpenter",
+   "removed": "2026-12-22",
+   "songs": [
+    "Losing My Shape"
+   ],
+   "url": "https://open.spotify.com/playlist/3RzT8lTo0IwscApWKwPma1"
+  },
+  {
    "name": "Night drive playlist",
    "removed": "2026-12-18",
    "songs": [
@@ -2117,5 +2096,5 @@
   "playlists": 61,
   "songs": 76
  },
- "updated": "2026-12-21T11:56+00:00"
+ "updated": "2026-12-22T11:43+00:00"
 }
