@@ -90,6 +90,12 @@ Spotify gibt Streams, Hörer und Playlisten **nicht** über eine Schnittstelle h
 2. Auf GitHub in den Ordner `data/imports/spotify/` hochladen (*Add file → Upload files*).
    Das Dashboard liest die Datei sofort ein; ältere Dateien können liegen bleiben.
 
+**Schnellweg nur für Follower:** in `data/imports/spotify/follower_manuell.csv` eine Zeile anhängen,
+   z. B. `2027-01-04,540`. Macht montags die Claude-Aufgabe „WUHA Zahlen-Update".
+
+**Top-Länder (für www.wuha.world):** `data/imports/laender.csv` ersetzen: `stand,platz,land`,
+   9 Zeilen, Ländernamen auf Englisch. Quelle: Spotify for Artists → Publikum, Hörer der letzten 28 Tage.
+
 **Playlisten:**
 1. Spotify for Artists → **Musik → Playlisten** zeigt alle Playlisten, in denen ihr seid.
 2. Die Datei `data/imports/playlists.csv` auf GitHub bearbeiten und pro Playlist eine Zeile eintragen,
