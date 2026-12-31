@@ -94,7 +94,7 @@ Spotify gibt Streams, Hörer und Playlisten **nicht** über eine Schnittstelle h
    z. B. `2027-01-04,540`. Macht montags die Claude-Aufgabe „WUHA Zahlen-Update".
 
 **Top-Länder (für www.wuha.world):** `data/imports/laender.csv` ersetzen: `stand,platz,land`,
-   9 Zeilen, Ländernamen auf Englisch. Quelle: Spotify for Artists → Publikum, Hörer der letzten 28 Tage.
+   5 bis 9 Zeilen, Ländernamen auf Englisch, stand = letzter Tag des Zeitraums. Quelle: Spotify for Artists → Publikum, Hörer der letzten 28 Tage.
 
 **Playlisten:**
 1. Spotify for Artists → **Musik → Playlisten** zeigt alle Playlisten, in denen ihr seid.
