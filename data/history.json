@@ -1231,6 +1231,7 @@
   "Meta: Seite 'WUHA' über Personen-Token gefunden",
   "Spotify-Import: 0-soundcharts-followers.csv (3 Tage)",
   "Spotify-Import: WUHA-audience-timeline.csv (1056 Tage)",
+  "Spotify-Import: follower_manuell.csv (1 Tage)",
   "Google Analytics: 71 Tage geladen",
   "Google Analytics: Länder für 70 Tage geladen",
   "Apple-Import: songs_1790726364_2015-06-30_2026-11-30.csv (8 Songs, Spalten: Titel, Wiedergaben, Durchschn. Hörer:innen pro Tag, Shazam-Anzahl, Radio Spins, Käufe)"
@@ -3287,8 +3288,8 @@
    "facebook": {
     "followers": 1156,
     "likes": 1156,
-    "reach": 66,
-    "views": 99
+    "reach": 67,
+    "views": 100
    },
    "instagram": {
     "followers": 78,
@@ -8596,7 +8597,10 @@
    "followers": 534,
    "listeners": 15,
    "streams": 17
+  },
+  "2026-12-29": {
+   "followers": 548
   }
  },
- "updated": "2026-12-31T08:02+00:00"
+ "updated": "2026-12-31T08:16+00:00"
 }
