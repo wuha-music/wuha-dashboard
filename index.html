@@ -100,7 +100,7 @@ a.station:hover{border-color:var(--line)}
 .tl .day.we{background:rgba(255,255,255,.025)}
 .tl .dl{font-size:10px;color:var(--muted);writing-mode:vertical-rl;transform:rotate(180deg);margin-top:auto}
 .tl .mk{width:14px;height:14px;border-radius:50%;cursor:default;flex:none}
-.tl .mk.post{background:var(--instagram)}.tl .mk.news{background:var(--website)}.tl .mk.other{background:#9085e9}
+.tl .mk.post{background:var(--instagram)}.tl .mk.tt{background:var(--tiktok)}.tl .mk.news{background:var(--website)}.tl .mk.other{background:#9085e9}
 .tl .legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--text-2);margin-top:10px}
 .tl .legend span{display:inline-flex;align-items:center;gap:6px}
 .tl .legend .mk{width:10px;height:10px}
@@ -674,8 +674,9 @@ Promise.all([fetch("data/postingplan.json?"+Date.now()).then(r=>r.json()), postS
     fetch("data/history.json?"+Date.now()).then(r=>r.json()),
     fetch("data/postingplan.json?"+Date.now()).then(r=>r.json()).catch(()=>({posts:[]})),
     (typeof postSheet==="function"?postSheet():Promise.resolve({m:{}})),
-    fetch("data/imports/aktivitaeten.csv?"+Date.now()).then(r=>r.ok?r.text():"").catch(()=>"")
-  ]).then(([h,P,S,A])=>{
+    fetch("data/imports/aktivitaeten.csv?"+Date.now()).then(r=>r.ok?r.text():"").catch(()=>""),
+    fetch("data/tiktok_posts.json?"+Date.now()).then(r=>r.ok?r.json():{posts:[]}).catch(()=>({posts:[]}))
+  ]).then(([h,P,S,A,T])=>{
     const box=document.getElementById("timeline");
     const snap=h.snapshots||{}, spd=h.spotify_daily||{};
     const today=new Date().toISOString().slice(0,10);
@@ -687,6 +688,7 @@ Promise.all([fetch("data/postingplan.json?"+Date.now()).then(r=>r.json()), postS
     const ev={}; const add=(d,k,t)=>{ (ev[d]=ev[d]||[]).push({k,t}); };
     (P.posts||[]).forEach(p=>{ const st=(S&&S.m&&S.m[p.id])?MAP[S.m[p.id]]:p.status;
       if(p.date && st==="Gepostet") add(p.date,"post",`Posting ${p.nr||p.id} · ${p.target||""}`); });
+    (T.posts||[]).forEach(t=>add(t.date,"tt",`TikTok-Video ${t.time} · ${t.title} · ${fmt(t.views)} Aufrufe`));
     parseCSV(A).forEach(a=>{ const k=/newsletter/i.test(a.typ)?"news":/post/i.test(a.typ)?"post":"other"; add(a.d,k,`${a.typ}: ${a.text}`); });
     let html="";
     NETS.forEach(([p,name])=>{
@@ -699,7 +701,7 @@ Promise.all([fetch("data/postingplan.json?"+Date.now()).then(r=>r.json()), postS
     const wk=d=>{const w=new Date(d+"T00:00:00Z").getUTCDay();return w===0||w===6;};
     html+=`<div class="ev"><div class="nm" style="font-size:13px;color:var(--muted)">Postings ·<br>Newsletter ·<br>Aktivitäten</div><div class="days" style="--yw:${YW}px;grid-template-columns:repeat(${TL_DAYS},1fr)">${
       days.map(d=>{ const e=ev[d]||[]; return `<div class="day${wk(d)?" we":""}">${e.map(x=>`<span class="mk ${x.k}" title="${deDate(d)} · ${escT(x.t)}"></span>`).join("")}<span class="dl">${deDate(d).slice(0,6)}</span></div>`;}).join("")}</div></div>`;
-    html+=`<div class="legend"><span><i class="mk post"></i>Posting (gepostet)</span><span><i class="mk news"></i>Newsletter</span><span><i class="mk other"></i>Sonstige Aktivität</span><span style="color:var(--muted)">Aktivitäten eintragen: data/imports/aktivitaeten.csv (datum,typ,text)</span></div>`;
+    html+=`<div class="legend"><span><i class="mk post"></i>Posting laut Plan (gepostet)</span><span><i class="mk tt"></i>TikTok-Video (mit Aufrufen)</span><span><i class="mk news"></i>Newsletter</span><span><i class="mk other"></i>Sonstige Aktivität</span><span style="color:var(--muted)">Aktivitäten eintragen: data/imports/aktivitaeten.csv (datum,typ,text)</span></div>`;
     const inWin=days.flatMap(d=>(ev[d]||[]).map(x=>({d,...x})));
     html+=`<div class="list">${inWin.length?inWin.map(x=>`<div><b>${deDate(x.d)}</b>${escT(x.t)}</div>`).join(""):"<div>Keine Einträge in diesen 30 Tagen.</div>"}</div>`;
     box.innerHTML=html;
