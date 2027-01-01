@@ -95,7 +95,10 @@ a.station:hover{border-color:var(--line)}
 .tl .nm i{font-style:normal;font-size:12px}
 .tl .ch{height:78px;position:relative}
 .tl .ev{display:grid;grid-template-columns:150px 1fr;gap:12px;margin-top:8px}
-.tl .days{display:grid;position:relative;padding-left:var(--yw,0px)}
+.tl .days{display:grid;position:relative;padding-left:var(--yw,0px);padding-right:var(--yr,0px)}
+.tlmode{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.tl .nm i.vw{display:block;color:var(--text-2)}
+.tl .sw{width:12px;height:12px;border-radius:2px;background:var(--muted);flex:none}.tl .sw.ln{height:2px;background:var(--text)}
 .tl .day{border-left:1px solid #2a2a28;min-height:120px;padding:4px 1px 2px;display:flex;flex-direction:column;gap:3px;align-items:center}
 .tl .day.we{background:rgba(255,255,255,.025)}
 .tl .dl{font-size:10px;color:var(--muted);writing-mode:vertical-rl;transform:rotate(180deg);margin-top:auto}
@@ -148,6 +151,11 @@ button.pill.small:disabled{opacity:.6;cursor:wait}
   <div class="kpis" id="kpis"></div>
 
   <h2>Wirkung · Timeline 30 Tage</h2>
+  <div class="tlmode" role="group" aria-label="Anzeige der Timeline">
+    <button class="pill small" type="button" data-tlmode="both" aria-pressed="true">Beides</button>
+    <button class="pill small" type="button" data-tlmode="fans" aria-pressed="false">Follower</button>
+    <button class="pill small" type="button" data-tlmode="views" aria-pressed="false">Aufrufe</button>
+  </div>
   <div class="tl" id="timeline"><div class="empty">Lädt …</div></div>
 
   <h2>Radio-Airplays</h2>
@@ -665,8 +673,9 @@ Promise.all([fetch("data/postingplan.json?"+Date.now()).then(r=>r.json()), postS
 
 // ---- Wirkung: Follower-Timeline (30 Tage) + Postings / Newsletter / Aktivitäten ----
 (function(){
-  const TL_DAYS=30, YW=46;
-  const NETS=[["facebook","Facebook"],["instagram","Instagram"],["tiktok","TikTok"],["spotify","Spotify"]];
+  const TL_DAYS=30, YW=46, YR=40;
+  const NETS=[["facebook","Facebook"],["instagram","Instagram"],["tiktok","TikTok"],["youtube","YouTube"],["spotify","Spotify"]];
+  const VLAB={tiktok:"Aufrufe der Videos vom Tag",spotify:"Streams"};
   const escT=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   function parseCSV(t){ const rows=[]; t.split(/\r?\n/).slice(1).forEach(l=>{ if(!l.trim())return;
       const m=l.match(/^\s*([^,]+),([^,]*),(.*)$/); if(!m)return; rows.push({d:m[1].trim(),typ:m[2].trim(),text:m[3].replace(/^"|"$/g,"").trim()}); }); return rows; }
@@ -683,6 +692,20 @@ Promise.all([fetch("data/postingplan.json?"+Date.now()).then(r=>r.json()), postS
     let end=Object.keys(snap).sort().pop()||today; if(today>end) end=today;
     const days=[]; for(let i=TL_DAYS-1;i>=0;i--) days.push(dayAdd(end,-i));
     const val=(p,d)=> p==="spotify" ? (typeof spd[d]?.followers==="number"?spd[d].followers:null) : (typeof snap[d]?.[p]?.followers==="number"?snap[d][p].followers:null);
+    // Aufrufe pro Tag. Der Abruf am Morgen liefert den Vortag, daher Snapshot-Datum − 1.
+    const vw={facebook:{},instagram:{},youtube:{},tiktok:{},spotify:{}}, vsum={};
+    const sd=Object.keys(snap).sort();
+    ["facebook","instagram"].forEach(p=>{ const s=[];
+      sd.forEach(d=>{ const v=snap[d]?.[p]?.views; if(typeof v==="number"){ vw[p][dayAdd(d,-1)]=v; s.push({d,v}); } }); vsum[p]=sum(s,TL_DAYS); });
+    { const s=sd.map(d=>({d,v:snap[d]?.youtube?.views_total})).filter(x=>typeof x.v==="number"); // Gesamtstand -> Zuwachs
+      s.forEach((x,i)=>{ if(i) vw.youtube[dayAdd(x.d,-1)]=Math.max(0,x.v-s[i-1].v); }); vsum.youtube=change(s,TL_DAYS).v; }
+    (T.posts||[]).forEach(t=>{ if(typeof t.views==="number") vw.tiktok[t.date]=(vw.tiktok[t.date]||0)+t.views; });
+    Object.keys(spd).forEach(d=>{ if(typeof spd[d].streams==="number") vw.spotify[d]=spd[d].streams; });
+    const inW=p=>days.map(d=>vw[p][d]).filter(v=>v!=null);
+    ["tiktok","spotify"].forEach(p=>{ const a=inW(p); vsum[p]=a.length?a.reduce((x,y)=>x+y,0):null; });
+    const vtext=p=> p==="tiktok" ? (vsum[p]==null?"keine Videos":`${fmt(vsum[p])} Aufrufe (${(T.posts||[]).filter(t=>days.includes(t.date)).length} Videos)`)
+      : p==="spotify" ? (vsum[p]==null?`Streams nur bis ${deDate(Object.keys(vw.spotify).sort().pop()||end)}`:`${fmt(vsum[p])} Streams`)
+      : vsum[p]==null?"keine Aufrufe":`${fmt(vsum[p])} Aufrufe`;
     // Events
     const MAP={posted:"Gepostet",planned:"Geplant",todo:"Entwurf"};
     const ev={}; const add=(d,k,t)=>{ (ev[d]=ev[d]||[]).push({k,t}); };
@@ -696,27 +719,48 @@ Promise.all([fetch("data/postingplan.json?"+Date.now()).then(r=>r.json()), postS
       // Stand am Fensteranfang: letzter Wert davor, falls erster Tag leer
       let first=have[0], last=have[have.length-1];
       const delta=(have.length>1)?last-first:null;
-      html+=`<div class="row"><div class="nm"><span style="color:${css("--"+p)}">${name}</span><b>${fmt(last)}</b><i class="${cls(delta)}">${delta==null?(have.length?"1 Messwert (wöchentlich)":"keine Daten"):sign(delta)+" in 30 Tagen"}</i></div><div class="ch"><canvas id="tl_${p}" aria-label="${name} Follower, 30 Tage"></canvas></div></div>`;
+      html+=`<div class="row"><div class="nm"><span style="color:${css("--"+p)}">${name}</span><b>${fmt(last)}</b><i class="${cls(delta)}">${delta==null?(have.length?"1 Messwert (wöchentlich)":"keine Daten"):sign(delta)+" in 30 Tagen"}</i><i class="vw">${vtext(p)}</i></div><div class="ch"><canvas id="tl_${p}" aria-label="${name} Follower und ${p==="spotify"?"Streams":"Aufrufe"}, 30 Tage"></canvas></div></div>`;
     });
     const wk=d=>{const w=new Date(d+"T00:00:00Z").getUTCDay();return w===0||w===6;};
-    html+=`<div class="ev"><div class="nm" style="font-size:13px;color:var(--muted)">Postings ·<br>Newsletter ·<br>Aktivitäten</div><div class="days" style="--yw:${YW}px;grid-template-columns:repeat(${TL_DAYS},1fr)">${
+    html+=`<div class="ev"><div class="nm" style="font-size:13px;color:var(--muted)">Postings ·<br>Newsletter ·<br>Aktivitäten</div><div class="days" style="--yw:${YW}px;--yr:${YR}px;grid-template-columns:repeat(${TL_DAYS},1fr)">${
       days.map(d=>{ const e=ev[d]||[]; return `<div class="day${wk(d)?" we":""}">${e.map(x=>`<span class="mk ${x.k}" title="${deDate(d)} · ${escT(x.t)}"></span>`).join("")}<span class="dl">${deDate(d).slice(0,6)}</span></div>`;}).join("")}</div></div>`;
-    html+=`<div class="legend"><span><i class="mk post"></i>Posting laut Plan (gepostet)</span><span><i class="mk tt"></i>TikTok-Video (mit Aufrufen)</span><span><i class="mk news"></i>Newsletter</span><span><i class="mk other"></i>Sonstige Aktivität</span><span style="color:var(--muted)">Aktivitäten eintragen: data/imports/aktivitaeten.csv (datum,typ,text)</span></div>`;
+    html+=`<div class="legend"><span><i class="sw ln"></i>Linie: Follower (links)</span><span><i class="sw"></i>Balken: Aufrufe pro Tag (rechts) · TikTok: Aufrufe der Videos am Posting-Tag · Spotify: Streams</span></div><div class="legend"><span><i class="mk post"></i>Posting laut Plan (gepostet)</span><span><i class="mk tt"></i>TikTok-Video (mit Aufrufen)</span><span><i class="mk news"></i>Newsletter</span><span><i class="mk other"></i>Sonstige Aktivität</span><span style="color:var(--muted)">Aktivitäten eintragen: data/imports/aktivitaeten.csv (datum,typ,text)</span></div>`;
     const inWin=days.flatMap(d=>(ev[d]||[]).map(x=>({d,...x})));
     html+=`<div class="list">${inWin.length?inWin.map(x=>`<div><b>${deDate(x.d)}</b>${escT(x.t)}</div>`).join(""):"<div>Keine Einträge in diesen 30 Tagen.</div>"}</div>`;
     box.innerHTML=html;
+    const tlCharts=[];
     NETS.forEach(([p,name])=>{
-      const color=css("--"+p), data=days.map(d=>val(p,d));
+      const color=css("--"+p), data=days.map(d=>val(p,d)), views=days.map(d=>vw[p][d]??null);
       const ctx=document.getElementById("tl_"+p).getContext("2d");
       const evDays=days.map(d=>(ev[d]||[]).length>0);
-      new Chart(ctx,{type:"line",data:{labels:days.map(d=>deDate(d)),datasets:[{data,borderColor:color,backgroundColor:color+"22",fill:true,borderWidth:2,tension:0,spanGaps:true,
-          pointRadius:data.map((v,i)=>v!=null&&(evDays[i]||(data[i-1]==null&&data[i+1]==null))?3:0),pointBackgroundColor:"#fff",pointHoverRadius:4}]},
+      const axis=(w,pos)=>({position:pos,afterFit:sc=>{sc.width=w;},border:{display:false}});
+      tlCharts.push({color,c:new Chart(ctx,{data:{labels:days.map(d=>deDate(d)),datasets:[
+          {type:"line",label:"Follower",yAxisID:"y",order:1,data,borderColor:color,backgroundColor:color+"22",fill:true,borderWidth:2,tension:0,spanGaps:true,
+            pointRadius:data.map((v,i)=>v!=null&&(evDays[i]||(data[i-1]==null&&data[i+1]==null))?3:0),pointBackgroundColor:"#fff",pointHoverRadius:4},
+          {type:"bar",label:VLAB[p]||"Aufrufe",yAxisID:"y2",order:2,data:views,backgroundColor:color+"66",borderRadius:2,barPercentage:.8,categoryPercentage:.8}]},
         options:{responsive:true,maintainAspectRatio:false,animation:false,layout:{padding:{left:0,right:0}},
           interaction:{mode:"index",intersect:false},
-          plugins:{legend:{display:false},tooltip:{backgroundColor:"#000",displayColors:false,callbacks:{label:i=>`${name}: ${fmt(i.parsed.y)}`,
-            afterLabel:i=>(ev[days[i.dataIndex]]||[]).map(x=>"• "+x.t).join("\n")}}},
-          scales:{x:{display:false,offset:true},y:{afterFit:sc=>{sc.width=YW;},ticks:{color:css("--muted"),maxTicksLimit:3,font:{size:10},callback:v=>fmt(v)},grid:{color:"#2a2a28"},border:{display:false},grace:"5%"}}}});
+          plugins:{legend:{display:false},tooltip:{backgroundColor:"#000",displayColors:false,filter:i=>i.parsed.y!=null,callbacks:{title:i=>i.length?`${name} · ${i[0].label}`:"",label:i=>`${i.dataset.label}: ${fmt(i.parsed.y)}`,
+            footer:i=>i.length?(ev[days[i[0].dataIndex]]||[]).map(x=>"• "+x.t):""},footerFont:{weight:"normal"}}},
+          scales:{x:{display:false,offset:true},
+            y:{...axis(YW,"left"),ticks:{color:css("--muted"),maxTicksLimit:3,font:{size:10},callback:v=>fmt(v)},grid:{color:"#2a2a28"},grace:"5%"},
+            y2:{...axis(YR,"right"),beginAtZero:true,suggestedMax:10,ticks:{color:css("--muted"),maxTicksLimit:3,precision:0,font:{size:10},callback:v=>fmt(v)},grid:{color:"#2a2a28",drawOnChartArea:false}}}}})});
     });
+    // Umschalter Beides / Follower / Aufrufe
+    const KEY="wuha_tl_mode", btns=[...document.querySelectorAll("[data-tlmode]")];
+    const setMode=m=>{
+      btns.forEach(b=>b.setAttribute("aria-pressed",b.dataset.tlmode===m));
+      tlCharts.forEach(({c,color})=>{
+        const [f,v]=c.data.datasets, o=c.options.scales;
+        f.hidden=m==="views"; v.hidden=m==="fans"; f.fill=m==="fans"; v.backgroundColor=color+(m==="views"?"cc":"66");
+        // Achsen bleiben gleich breit, damit die Tage über den Postings stehen
+        o.y.ticks.display=o.y.grid.drawOnChartArea=m!=="views"; o.y2.ticks.display=m!=="fans"; o.y2.grid.drawOnChartArea=m==="views";
+        c.update();
+      });
+    };
+    btns.forEach(b=>b.addEventListener("click",()=>{ setMode(b.dataset.tlmode); try{localStorage.setItem(KEY,b.dataset.tlmode)}catch(e){} }));
+    let m0="both"; try{m0=localStorage.getItem(KEY)||m0}catch(e){}
+    setMode(["both","fans","views"].includes(m0)?m0:"both");
   }).catch(e=>{ document.getElementById("timeline").innerHTML=`<div class="note">Timeline konnte nicht geladen werden.</div>`; });
 })();
 </script>
