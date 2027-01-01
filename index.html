@@ -87,6 +87,26 @@ a.station:hover{border-color:var(--line)}
 .station .row{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:8px 12px;border-top:1px solid var(--line);font-size:12px;color:var(--text-2)}
 .station .row b{font:400 20px/1 Anton,Impact,sans-serif;color:var(--text)}
 .station .row span{white-space:nowrap}
+
+.tl{background:var(--surface);border-radius:4px;padding:16px 16px 10px}
+.tl .row{display:grid;grid-template-columns:150px 1fr;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding:6px 0}
+.tl .row:last-of-type{border-bottom:0}
+.tl .nm{font-size:13px;line-height:1.3}.tl .nm b{display:block;font:400 24px/1.1 Anton,Impact,sans-serif;color:var(--text)}
+.tl .nm i{font-style:normal;font-size:12px}
+.tl .ch{height:78px;position:relative}
+.tl .ev{display:grid;grid-template-columns:150px 1fr;gap:12px;margin-top:8px}
+.tl .days{display:grid;position:relative;padding-left:var(--yw,0px)}
+.tl .day{border-left:1px solid #2a2a28;min-height:120px;padding:4px 1px 2px;display:flex;flex-direction:column;gap:3px;align-items:center}
+.tl .day.we{background:rgba(255,255,255,.025)}
+.tl .dl{font-size:10px;color:var(--muted);writing-mode:vertical-rl;transform:rotate(180deg);margin-top:auto}
+.tl .mk{width:14px;height:14px;border-radius:50%;cursor:default;flex:none}
+.tl .mk.post{background:var(--instagram)}.tl .mk.news{background:var(--website)}.tl .mk.other{background:#9085e9}
+.tl .legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--text-2);margin-top:10px}
+.tl .legend span{display:inline-flex;align-items:center;gap:6px}
+.tl .legend .mk{width:10px;height:10px}
+.tl .list{margin-top:10px;font-size:13px;color:var(--text-2)}
+.tl .list div{padding:3px 0;border-top:1px solid #2a2a28}.tl .list b{color:var(--text);font-weight:500;margin-right:8px}
+@media (max-width:700px){.tl .row,.tl .ev{grid-template-columns:1fr}.tl .day{min-height:90px}}
 @media (max-width:600px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.card .big{font-size:40px}}
 .topr{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 button.pill.small:disabled{opacity:.6;cursor:wait}
@@ -126,6 +146,9 @@ button.pill.small:disabled{opacity:.6;cursor:wait}
   </div>
 
   <div class="kpis" id="kpis"></div>
+
+  <h2>Wirkung · Timeline 30 Tage</h2>
+  <div class="tl" id="timeline"><div class="empty">Lädt …</div></div>
 
   <h2>Radio-Airplays</h2>
   <div id="airplay"></div>
@@ -639,6 +662,61 @@ Promise.all([fetch("data/postingplan.json?"+Date.now()).then(r=>r.json()), postS
   renderPosts(P);
 })
   .catch(()=>{ document.getElementById("posts").innerHTML=`<div class="note">Postingplan noch nicht vorhanden.</div>`; });
+
+// ---- Wirkung: Follower-Timeline (30 Tage) + Postings / Newsletter / Aktivitäten ----
+(function(){
+  const TL_DAYS=30, YW=46;
+  const NETS=[["facebook","Facebook"],["instagram","Instagram"],["tiktok","TikTok"],["spotify","Spotify"]];
+  const escT=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  function parseCSV(t){ const rows=[]; t.split(/\r?\n/).slice(1).forEach(l=>{ if(!l.trim())return;
+      const m=l.match(/^\s*([^,]+),([^,]*),(.*)$/); if(!m)return; rows.push({d:m[1].trim(),typ:m[2].trim(),text:m[3].replace(/^"|"$/g,"").trim()}); }); return rows; }
+  Promise.all([
+    fetch("data/history.json?"+Date.now()).then(r=>r.json()),
+    fetch("data/postingplan.json?"+Date.now()).then(r=>r.json()).catch(()=>({posts:[]})),
+    (typeof postSheet==="function"?postSheet():Promise.resolve({m:{}})),
+    fetch("data/imports/aktivitaeten.csv?"+Date.now()).then(r=>r.ok?r.text():"").catch(()=>"")
+  ]).then(([h,P,S,A])=>{
+    const box=document.getElementById("timeline");
+    const snap=h.snapshots||{}, spd=h.spotify_daily||{};
+    const today=new Date().toISOString().slice(0,10);
+    let end=Object.keys(snap).sort().pop()||today; if(today>end) end=today;
+    const days=[]; for(let i=TL_DAYS-1;i>=0;i--) days.push(dayAdd(end,-i));
+    const val=(p,d)=> p==="spotify" ? (typeof spd[d]?.followers==="number"?spd[d].followers:null) : (typeof snap[d]?.[p]?.followers==="number"?snap[d][p].followers:null);
+    // Events
+    const MAP={posted:"Gepostet",planned:"Geplant",todo:"Entwurf"};
+    const ev={}; const add=(d,k,t)=>{ (ev[d]=ev[d]||[]).push({k,t}); };
+    (P.posts||[]).forEach(p=>{ const st=(S&&S.m&&S.m[p.id])?MAP[S.m[p.id]]:p.status;
+      if(p.date && st==="Gepostet") add(p.date,"post",`Posting ${p.nr||p.id} · ${p.target||""}`); });
+    parseCSV(A).forEach(a=>{ const k=/newsletter/i.test(a.typ)?"news":/post/i.test(a.typ)?"post":"other"; add(a.d,k,`${a.typ}: ${a.text}`); });
+    let html="";
+    NETS.forEach(([p,name])=>{
+      const vs=days.map(d=>val(p,d)), have=vs.filter(v=>v!=null);
+      // Stand am Fensteranfang: letzter Wert davor, falls erster Tag leer
+      let first=have[0], last=have[have.length-1];
+      const delta=(have.length>1)?last-first:null;
+      html+=`<div class="row"><div class="nm"><span style="color:${css("--"+p)}">${name}</span><b>${fmt(last)}</b><i class="${cls(delta)}">${delta==null?(have.length?"1 Messwert (wöchentlich)":"keine Daten"):sign(delta)+" in 30 Tagen"}</i></div><div class="ch"><canvas id="tl_${p}" aria-label="${name} Follower, 30 Tage"></canvas></div></div>`;
+    });
+    const wk=d=>{const w=new Date(d+"T00:00:00Z").getUTCDay();return w===0||w===6;};
+    html+=`<div class="ev"><div class="nm" style="font-size:13px;color:var(--muted)">Postings ·<br>Newsletter ·<br>Aktivitäten</div><div class="days" style="--yw:${YW}px;grid-template-columns:repeat(${TL_DAYS},1fr)">${
+      days.map(d=>{ const e=ev[d]||[]; return `<div class="day${wk(d)?" we":""}">${e.map(x=>`<span class="mk ${x.k}" title="${deDate(d)} · ${escT(x.t)}"></span>`).join("")}<span class="dl">${deDate(d).slice(0,6)}</span></div>`;}).join("")}</div></div>`;
+    html+=`<div class="legend"><span><i class="mk post"></i>Posting (gepostet)</span><span><i class="mk news"></i>Newsletter</span><span><i class="mk other"></i>Sonstige Aktivität</span><span style="color:var(--muted)">Aktivitäten eintragen: data/imports/aktivitaeten.csv (datum,typ,text)</span></div>`;
+    const inWin=days.flatMap(d=>(ev[d]||[]).map(x=>({d,...x})));
+    html+=`<div class="list">${inWin.length?inWin.map(x=>`<div><b>${deDate(x.d)}</b>${escT(x.t)}</div>`).join(""):"<div>Keine Einträge in diesen 30 Tagen.</div>"}</div>`;
+    box.innerHTML=html;
+    NETS.forEach(([p,name])=>{
+      const color=css("--"+p), data=days.map(d=>val(p,d));
+      const ctx=document.getElementById("tl_"+p).getContext("2d");
+      const evDays=days.map(d=>(ev[d]||[]).length>0);
+      new Chart(ctx,{type:"line",data:{labels:days.map(d=>deDate(d)),datasets:[{data,borderColor:color,backgroundColor:color+"22",fill:true,borderWidth:2,tension:0,spanGaps:true,
+          pointRadius:data.map((v,i)=>v!=null&&(evDays[i]||(data[i-1]==null&&data[i+1]==null))?3:0),pointBackgroundColor:"#fff",pointHoverRadius:4}]},
+        options:{responsive:true,maintainAspectRatio:false,animation:false,layout:{padding:{left:0,right:0}},
+          interaction:{mode:"index",intersect:false},
+          plugins:{legend:{display:false},tooltip:{backgroundColor:"#000",displayColors:false,callbacks:{label:i=>`${name}: ${fmt(i.parsed.y)}`,
+            afterLabel:i=>(ev[days[i.dataIndex]]||[]).map(x=>"• "+x.t).join("\n")}}},
+          scales:{x:{display:false,offset:true},y:{afterFit:sc=>{sc.width=YW;},ticks:{color:css("--muted"),maxTicksLimit:3,font:{size:10},callback:v=>fmt(v)},grid:{color:"#2a2a28"},border:{display:false},grace:"5%"}}}});
+    });
+  }).catch(e=>{ document.getElementById("timeline").innerHTML=`<div class="note">Timeline konnte nicht geladen werden.</div>`; });
+})();
 </script>
 </body>
 </html>
