@@ -709,7 +709,7 @@ Promise.all([fetch("data/postingplan.json?"+Date.now()).then(r=>r.json()), postS
     const CH={facebook:"Facebook",instagram:"Instagram",tiktok:"TikTok",youtube:"YouTube"};
     const ev={}; const add=(d,k,t)=>{ (ev[d]=ev[d]||[]).push({k,t}); };
     const posted=(d,p)=>(ev[d]||[]).some(x=>x.k===p);
-    ["facebook","instagram","youtube"].forEach(p=>(h.posts?.[p]||[]).forEach(x=>add(x.date,p,`${CH[p]} ${x.time} · ${x.title||"ohne Text"}`)));
+    ["facebook","instagram","youtube"].forEach(p=>(h.posts?.[p]||[]).filter(x=>!x.shared).forEach(x=>add(x.date,p,`${CH[p]} ${x.time} · ${x.title||"ohne Text"}`)));
     (T.posts||[]).forEach(t=>add(t.date,"tiktok",`TikTok ${t.time} · ${t.title} · ${fmt(t.views)} Aufrufe`));
     parseCSV(A).forEach(a=>{ const k=/newsletter/i.test(a.typ)?"news":"other"; add(a.d,k,`${a.typ}: ${a.text}`); });
     let html="";

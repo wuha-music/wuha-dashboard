@@ -149,10 +149,18 @@ def meta():
     out["facebook"] = fb
     try:
         r = http(f"{base}/{page['id']}/published_posts?" + urllib.parse.urlencode({
-            "fields": "created_time,message,story", "limit": 100, "access_token": token}))
+            "fields": "created_time,message,story,status_type,parent_id,attachments{type}", "limit": 100, "access_token": token}))
         # Profil-/Titelbildwechsel sind keine Postings
         add_posts("facebook", [(p["created_time"], p.get("message") or p.get("story")) for p in r["data"]
                                if not re.search(r"(cover photo|profile picture|Titelbild|Profilbild)", p.get("story", ""))])
+        # Geteilte Beiträge markieren (Timeline blendet sie aus)
+        info = {p["created_time"]: p for p in r["data"]}
+        for x, ts in zip(POSTS["facebook"], sorted(k for k in info if not re.search(
+                r"(cover photo|profile picture|Titelbild|Profilbild)", info[k].get("story", "")))):
+            p = info[ts]
+            x["art"] = "/".join([p.get("status_type") or "-"] + [
+                a.get("type", "-") for a in p.get("attachments", {}).get("data", [])])
+            x["shared"] = bool(p.get("parent_id"))
     except Exception as e:  # noqa: BLE001
         log(f"Facebook: Beiträge nicht verfügbar ({e})")
 
