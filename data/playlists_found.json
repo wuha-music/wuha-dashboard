@@ -1,7 +1,7 @@
 {
  "log": [
   "Gmail: 62 Mails mit Label „Playlist Sub“, davon neu: 0",
-  "Soundcharts: 62 Playlists mit WUHA · Rest-Kontingent 982"
+  "Soundcharts: heute keine Abfrage (nur Mo, Do; letzte: 2026-12-31)."
  ],
  "mails_seen": [
   "1825321852762272607",
@@ -2130,5 +2130,5 @@
   "playlists": 62,
   "songs": 78
  },
- "updated": "2026-12-31T12:26+00:00"
+ "updated": "2027-01-01T12:54+00:00"
 }
