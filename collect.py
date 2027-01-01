@@ -22,6 +22,7 @@ import sys
 import urllib.error
 import urllib.parse
 import urllib.request
+from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(ROOT, "data")
@@ -32,6 +33,7 @@ BROWSER_UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.3
 
 CFG = json.load(open(os.path.join(ROOT, "config.json"), encoding="utf-8"))
 LOG = []
+POSTS = {}  # wirklich veröffentlichte Beiträge je Kanal (für die Punkte in der Timeline)
 
 
 def log(msg):
@@ -77,6 +79,17 @@ def num(s):
     if suf:
         return int(float(n.replace(",", ".")) * (1000 if suf == "k" else 1_000_000))
     return int(re.sub(r"[.,]", "", n))
+
+
+def add_posts(channel, items):
+    """items: [(ISO-Zeit, Text)] -> Datum/Uhrzeit in Wiener Zeit, erste Textzeile als Titel"""
+    out = []
+    for ts, text in items:
+        ts = re.sub(r"([+-]\d\d)(\d\d)$", r"\1:\2", ts.replace("Z", "+00:00"))
+        t = dt.datetime.fromisoformat(ts).astimezone(ZoneInfo("Europe/Vienna"))
+        title = next((z.strip() for z in (text or "").splitlines() if z.strip()), "")[:90]
+        out.append({"date": t.date().isoformat(), "time": t.strftime("%H:%M"), "title": title})
+    POSTS[channel] = sorted(out, key=lambda x: (x["date"], x["time"]))
 
 
 # ---------------------------------------------------------------- Plattformen
@@ -134,6 +147,14 @@ def meta():
         except Exception as e:  # noqa: BLE001
             log(f"Facebook: Metrik {metric} nicht verfügbar ({e})")
     out["facebook"] = fb
+    try:
+        r = http(f"{base}/{page['id']}/published_posts?" + urllib.parse.urlencode({
+            "fields": "created_time,message,story", "limit": 100, "access_token": token}))
+        # Profil-/Titelbildwechsel sind keine Postings
+        add_posts("facebook", [(p["created_time"], p.get("message") or p.get("story")) for p in r["data"]
+                               if not re.search(r"(cover photo|profile picture|Titelbild|Profilbild)", p.get("story", ""))])
+    except Exception as e:  # noqa: BLE001
+        log(f"Facebook: Beiträge nicht verfügbar ({e})")
 
     if ig_acc:
         ig = {"followers": ig_acc.get("followers_count"), "posts": ig_acc.get("media_count")}
@@ -147,6 +168,12 @@ def meta():
             except Exception as e:  # noqa: BLE001
                 log(f"Instagram: Metrik {metric} nicht verfügbar ({e})")
         out["instagram"] = ig
+        try:
+            r = http(f"{base}/{ig_acc['id']}/media?" + urllib.parse.urlencode({
+                "fields": "timestamp,caption", "limit": 100, "access_token": token}))
+            add_posts("instagram", [(p["timestamp"], p.get("caption")) for p in r["data"]])
+        except Exception as e:  # noqa: BLE001
+            log(f"Instagram: Beiträge nicht verfügbar ({e})")
     else:
         log("Instagram: kein Konto mit der Facebook-Seite verknüpft")
     return out
@@ -160,6 +187,13 @@ def youtube():
     r = http("https://www.googleapis.com/youtube/v3/channels?" + urllib.parse.urlencode(
         {"part": "statistics", "id": ch, "key": key}))
     s = r["items"][0]["statistics"]
+    try:
+        v = http("https://www.googleapis.com/youtube/v3/playlistItems?" + urllib.parse.urlencode(
+            {"part": "snippet,contentDetails", "playlistId": "UU" + ch[2:], "maxResults": 50, "key": key}))
+        add_posts("youtube", [(i["contentDetails"]["videoPublishedAt"], i["snippet"]["title"])
+                              for i in v["items"] if i["contentDetails"].get("videoPublishedAt")])
+    except Exception as e:  # noqa: BLE001
+        log(f"YouTube: Videos nicht verfügbar ({e})")
     return {"youtube": {"followers": int(s.get("subscriberCount", 0)),
                         "views_total": int(s.get("viewCount", 0)),
                         "videos": int(s.get("videoCount", 0))}}
@@ -523,6 +557,7 @@ def main():
     old = hist["snapshots"].get(today, {})
     old.update({k: {kk: vv for kk, vv in v.items() if vv is not None} for k, v in snap.items()})
     hist["snapshots"][today] = old
+    hist.setdefault("posts", {}).update(POSTS)  # nicht abrufbare Kanäle behalten den letzten Stand
 
     spotify_imports(hist)
     try:

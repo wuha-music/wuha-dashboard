@@ -103,7 +103,7 @@ a.station:hover{border-color:var(--line)}
 .tl .day.we{background:rgba(255,255,255,.025)}
 .tl .dl{font-size:10px;color:var(--muted);writing-mode:vertical-rl;transform:rotate(180deg);margin-top:auto}
 .tl .mk{width:14px;height:14px;border-radius:50%;cursor:default;flex:none}
-.tl .mk.post{background:var(--instagram)}.tl .mk.tt{background:var(--tiktok)}.tl .mk.news{background:var(--website)}.tl .mk.other{background:#9085e9}
+.tl .mk.instagram{background:var(--instagram)}.tl .mk.facebook{background:var(--facebook)}.tl .mk.tiktok{background:var(--tiktok)}.tl .mk.youtube{background:var(--youtube)}.tl .mk.news{background:var(--website)}.tl .mk.other{background:#9085e9}
 .tl .legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12px;color:var(--text-2);margin-top:10px}
 .tl .legend span{display:inline-flex;align-items:center;gap:6px}
 .tl .legend .mk{width:10px;height:10px}
@@ -681,11 +681,9 @@ Promise.all([fetch("data/postingplan.json?"+Date.now()).then(r=>r.json()), postS
       const m=l.match(/^\s*([^,]+),([^,]*),(.*)$/); if(!m)return; rows.push({d:m[1].trim(),typ:m[2].trim(),text:m[3].replace(/^"|"$/g,"").trim()}); }); return rows; }
   Promise.all([
     fetch("data/history.json?"+Date.now()).then(r=>r.json()),
-    fetch("data/postingplan.json?"+Date.now()).then(r=>r.json()).catch(()=>({posts:[]})),
-    (typeof postSheet==="function"?postSheet():Promise.resolve({m:{}})),
     fetch("data/imports/aktivitaeten.csv?"+Date.now()).then(r=>r.ok?r.text():"").catch(()=>""),
     fetch("data/tiktok_posts.json?"+Date.now()).then(r=>r.ok?r.json():{posts:[]}).catch(()=>({posts:[]}))
-  ]).then(([h,P,S,A,T])=>{
+  ]).then(([h,A,T])=>{
     const box=document.getElementById("timeline");
     const snap=h.snapshots||{}, spd=h.spotify_daily||{};
     const today=new Date().toISOString().slice(0,10);
@@ -707,12 +705,13 @@ Promise.all([fetch("data/postingplan.json?"+Date.now()).then(r=>r.json()), postS
       : p==="spotify" ? (vsum[p]==null?`Streams nur bis ${deDate(Object.keys(vw.spotify).sort().pop()||end)}`:`${fmt(vsum[p])} Streams`)
       : vsum[p]==null?"keine Aufrufe":`${fmt(vsum[p])} Aufrufe`;
     // Events
-    const MAP={posted:"Gepostet",planned:"Geplant",todo:"Entwurf"};
+    // Postings: nur wirklich Veröffentlichtes (Abruf bei Meta/YouTube, TikTok Studio) – nicht der Postingplan
+    const CH={facebook:"Facebook",instagram:"Instagram",tiktok:"TikTok",youtube:"YouTube"};
     const ev={}; const add=(d,k,t)=>{ (ev[d]=ev[d]||[]).push({k,t}); };
-    (P.posts||[]).forEach(p=>{ const st=(S&&S.m&&S.m[p.id])?MAP[S.m[p.id]]:p.status;
-      if(p.date && st==="Gepostet") add(p.date,"post",`Posting ${p.nr||p.id} · ${p.target||""}`); });
-    (T.posts||[]).forEach(t=>add(t.date,"tt",`TikTok-Video ${t.time} · ${t.title} · ${fmt(t.views)} Aufrufe`));
-    parseCSV(A).forEach(a=>{ const k=/newsletter/i.test(a.typ)?"news":/post/i.test(a.typ)?"post":"other"; add(a.d,k,`${a.typ}: ${a.text}`); });
+    const posted=(d,p)=>(ev[d]||[]).some(x=>x.k===p);
+    ["facebook","instagram","youtube"].forEach(p=>(h.posts?.[p]||[]).forEach(x=>add(x.date,p,`${CH[p]} ${x.time} · ${x.title||"ohne Text"}`)));
+    (T.posts||[]).forEach(t=>add(t.date,"tiktok",`TikTok ${t.time} · ${t.title} · ${fmt(t.views)} Aufrufe`));
+    parseCSV(A).forEach(a=>{ const k=/newsletter/i.test(a.typ)?"news":"other"; add(a.d,k,`${a.typ}: ${a.text}`); });
     let html="";
     NETS.forEach(([p,name])=>{
       const vs=days.map(d=>val(p,d)), have=vs.filter(v=>v!=null);
@@ -724,7 +723,7 @@ Promise.all([fetch("data/postingplan.json?"+Date.now()).then(r=>r.json()), postS
     const wk=d=>{const w=new Date(d+"T00:00:00Z").getUTCDay();return w===0||w===6;};
     html+=`<div class="ev"><div class="nm" style="font-size:13px;color:var(--muted)">Postings ·<br>Newsletter ·<br>Aktivitäten</div><div class="days" style="--yw:${YW}px;--yr:${YR}px;grid-template-columns:repeat(${TL_DAYS},1fr)">${
       days.map(d=>{ const e=ev[d]||[]; return `<div class="day${wk(d)?" we":""}">${e.map(x=>`<span class="mk ${x.k}" title="${deDate(d)} · ${escT(x.t)}"></span>`).join("")}<span class="dl">${deDate(d).slice(0,6)}</span></div>`;}).join("")}</div></div>`;
-    html+=`<div class="legend"><span><i class="sw ln"></i>Linie: Follower (links)</span><span><i class="sw"></i>Balken: Aufrufe pro Tag (rechts) · TikTok: Aufrufe der Videos am Posting-Tag · Spotify: Streams</span></div><div class="legend"><span><i class="mk post"></i>Posting laut Plan (gepostet)</span><span><i class="mk tt"></i>TikTok-Video (mit Aufrufen)</span><span><i class="mk news"></i>Newsletter</span><span><i class="mk other"></i>Sonstige Aktivität</span><span style="color:var(--muted)">Aktivitäten eintragen: data/imports/aktivitaeten.csv (datum,typ,text)</span></div>`;
+    html+=`<div class="legend"><span><i class="sw ln"></i>Linie: Follower (links), Punkt = an dem Tag in diesem Kanal gepostet</span><span><i class="sw"></i>Balken: Aufrufe pro Tag (rechts) · TikTok: Aufrufe der Videos am Posting-Tag · Spotify: Streams</span></div><div class="legend">${Object.keys(CH).map(p=>`<span><i class="mk ${p}"></i>${CH[p]}-Posting</span>`).join("")}<span><i class="mk news"></i>Newsletter</span><span><i class="mk other"></i>Sonstige Aktivität</span><span style="color:var(--muted)">Aktivitäten eintragen: data/imports/aktivitaeten.csv (datum,typ,text)</span></div>`;
     const inWin=days.flatMap(d=>(ev[d]||[]).map(x=>({d,...x})));
     html+=`<div class="list">${inWin.length?inWin.map(x=>`<div><b>${deDate(x.d)}</b>${escT(x.t)}</div>`).join(""):"<div>Keine Einträge in diesen 30 Tagen.</div>"}</div>`;
     box.innerHTML=html;
@@ -732,16 +731,17 @@ Promise.all([fetch("data/postingplan.json?"+Date.now()).then(r=>r.json()), postS
     NETS.forEach(([p,name])=>{
       const color=css("--"+p), data=days.map(d=>val(p,d)), views=days.map(d=>vw[p][d]??null);
       const ctx=document.getElementById("tl_"+p).getContext("2d");
-      const evDays=days.map(d=>(ev[d]||[]).length>0);
+      // Punkt nur an Tagen mit echtem Posting in diesem Kanal; einzelner Messwert (Spotify) als kurzer Strich
+      const post=days.map(d=>posted(d,p)), solo=data.map((v,i)=>v!=null&&!post[i]&&data[i-1]==null&&data[i+1]==null);
       const axis=(w,pos)=>({position:pos,afterFit:sc=>{sc.width=w;},border:{display:false}});
       tlCharts.push({color,c:new Chart(ctx,{data:{labels:days.map(d=>deDate(d)),datasets:[
           {type:"line",label:"Follower",yAxisID:"y",order:1,data,borderColor:color,backgroundColor:color+"22",fill:true,borderWidth:2,tension:0,spanGaps:true,
-            pointRadius:data.map((v,i)=>v!=null&&(evDays[i]||(data[i-1]==null&&data[i+1]==null))?3:0),pointBackgroundColor:"#fff",pointHoverRadius:4},
+            pointRadius:data.map((v,i)=>v==null?0:post[i]?3:solo[i]?7:0),pointStyle:solo.map(x=>x?"line":"circle"),pointBorderWidth:solo.map(x=>x?2:1),pointBackgroundColor:"#fff",pointHoverRadius:4},
           {type:"bar",label:VLAB[p]||"Aufrufe",yAxisID:"y2",order:2,data:views,backgroundColor:color+"66",borderRadius:2,barPercentage:.8,categoryPercentage:.8}]},
         options:{responsive:true,maintainAspectRatio:false,animation:false,layout:{padding:{left:0,right:0}},
           interaction:{mode:"index",intersect:false},
           plugins:{legend:{display:false},tooltip:{backgroundColor:"#000",displayColors:false,filter:i=>i.parsed.y!=null,callbacks:{title:i=>i.length?`${name} · ${i[0].label}`:"",label:i=>`${i.dataset.label}: ${fmt(i.parsed.y)}`,
-            footer:i=>i.length?(ev[days[i[0].dataIndex]]||[]).map(x=>"• "+x.t):""},footerFont:{weight:"normal"}}},
+            footer:i=>i.length?(ev[days[i[0].dataIndex]]||[]).filter(x=>!CH[x.k]||x.k===p).map(x=>"• "+x.t):""},footerFont:{weight:"normal"}}},
           scales:{x:{display:false,offset:true},
             y:{...axis(YW,"left"),ticks:{color:css("--muted"),maxTicksLimit:3,font:{size:10},callback:v=>fmt(v)},grid:{color:"#2a2a28"},grace:"5%"},
             y2:{...axis(YR,"right"),beginAtZero:true,suggestedMax:10,ticks:{color:css("--muted"),maxTicksLimit:3,precision:0,font:{size:10},callback:v=>fmt(v)},grid:{color:"#2a2a28",drawOnChartArea:false}}}}})});
