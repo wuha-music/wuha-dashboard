@@ -76,7 +76,7 @@
   ],
   "source": "songs_1790726364_2015-06-30_2026-11-30.csv",
   "stand": "2026-11-30",
-  "updated": "2027-01-01"
+  "updated": "2027-01-02"
  },
  "apple_daily": {},
  "apple_totals": {
@@ -1241,8 +1241,8 @@
   "Spotify-Import: 0-soundcharts-followers.csv (3 Tage)",
   "Spotify-Import: WUHA-audience-timeline.csv (1056 Tage)",
   "Spotify-Import: follower_manuell.csv (1 Tage)",
-  "Google Analytics: 71 Tage geladen",
-  "Google Analytics: Länder für 71 Tage geladen",
+  "Google Analytics: 70 Tage geladen",
+  "Google Analytics: Länder für 70 Tage geladen",
   "Apple-Import: songs_1790726364_2015-06-30_2026-11-30.csv (8 Songs, Spalten: Titel, Wiedergaben, Durchschn. Hörer:innen pro Tag, Shazam-Anzahl, Radio Spins, Käufe)"
  ],
  "playlists": {
@@ -1253,7 +1253,7 @@
   ],
   "rows": [],
   "source": "playlists_manuell.csv",
-  "updated": "2027-01-01"
+  "updated": "2027-01-02"
  },
  "posts": {
   "facebook": [
@@ -4372,6 +4372,46 @@
     "followers": 11,
     "videos": 22,
     "views_total": 4688
+   }
+  },
+  "2027-01-02": {
+   "bandsintown": {
+    "events": 0,
+    "followers": 32
+   },
+   "deezer": {
+    "albums": 7,
+    "followers": 0
+   },
+   "facebook": {
+    "followers": 1155,
+    "likes": 1155,
+    "reach": 28,
+    "views": 85
+   },
+   "instagram": {
+    "followers": 78,
+    "posts": 62,
+    "profile_views": 1,
+    "reach": 12,
+    "views": 15
+   },
+   "soundcloud": {
+    "followers": 55,
+    "tracks": 7
+   },
+   "tiktok": {
+    "followers": 108,
+    "likes": 564,
+    "videos": 58
+   },
+   "whatsapp": {
+    "followers": 7
+   },
+   "youtube": {
+    "followers": 11,
+    "videos": 22,
+    "views_total": 4735
    }
   }
  },
@@ -9660,5 +9700,5 @@
    "followers": 548
   }
  },
- "updated": "2027-01-01T15:17+00:00"
+ "updated": "2027-01-02T12:09+00:00"
 }
