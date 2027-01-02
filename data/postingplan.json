@@ -3,8 +3,21 @@
  "quelle": "WUHA – Weekly Social Plan (Cowork)",
  "quelle_url": "https://claude.ai/artifact/SX5fwoxsR56E2j7smNAA9P",
  "abgleich": {
-  "zeit": "2027-01-01T05:09+01:00",
-  "geaendert": []
+  "zeit": "2027-01-02T05:08+01:00",
+  "geaendert": [
+   "#: neu → Gepostet",
+   "#: neu → Gepostet",
+   "#: neu → Gepostet",
+   "#6: Geplant → Gepostet",
+   "MM #6: Geplant → Gepostet",
+   "Listen #5: Geplant → Gepostet",
+   "#7: Entwurf → Gepostet",
+   "Listen #1: neu → Entwurf",
+   "#8: neu → Geplant",
+   "Listen #2: neu → Entwurf",
+   "Listen #3: neu → Entwurf",
+   "Listen #4: neu → Entwurf"
+  ]
  },
  "posts": [
   {
@@ -104,6 +117,18 @@
    "clip_fehlt": false
   },
   {
+   "id": "ex1",
+   "nr": "#",
+   "date": "2026-12-12",
+   "time": "19:25",
+   "platform": "IG · TikTok · FB",
+   "target": "Reel · ohne Text",
+   "status": "Gepostet",
+   "file": "",
+   "url": "",
+   "clip_fehlt": false
+  },
+  {
    "id": "pc4",
    "nr": "#4",
    "date": "2026-12-14",
@@ -128,6 +153,18 @@
    "clip_fehlt": false
   },
   {
+   "id": "ex2",
+   "nr": "#",
+   "date": "2026-12-16",
+   "time": "08:04",
+   "platform": "IG · TikTok · FB",
+   "target": "Reel · Almost our favorite bass player",
+   "status": "Gepostet",
+   "file": "",
+   "url": "",
+   "clip_fehlt": false
+  },
+  {
    "id": "li3",
    "nr": "Listen #3",
    "date": "2026-12-16",
@@ -142,10 +179,22 @@
   {
    "id": "pc5",
    "nr": "#5",
-   "date": "2026-12-20",
+   "date": "2026-12-18",
    "time": "19:00",
    "platform": "IG · TikTok · FB",
    "target": "Madrid · Nothing Is Forever",
+   "status": "Gepostet",
+   "file": "",
+   "url": "",
+   "clip_fehlt": false
+  },
+  {
+   "id": "ex3",
+   "nr": "#",
+   "date": "2026-12-21",
+   "time": "18:44",
+   "platform": "IG · TikTok · FB",
+   "target": "Foto · ohne Text",
    "status": "Gepostet",
    "file": "",
    "url": "",
@@ -182,7 +231,7 @@
    "time": "13:00",
    "platform": "IG · TikTok · FB",
    "target": "Kuala Lumpur · Losing My Shape",
-   "status": "Geplant",
+   "status": "Gepostet",
    "file": "",
    "url": "",
    "clip_fehlt": false
@@ -194,7 +243,7 @@
    "time": "19:00",
    "platform": "IG · TikTok · FB",
    "target": "Midnight Mile · Caroline (Extended Club Mix)",
-   "status": "Geplant",
+   "status": "Gepostet",
    "file": "",
    "url": "",
    "clip_fehlt": false
@@ -206,7 +255,7 @@
    "time": "19:00",
    "platform": "IG · TikTok · FB",
    "target": "Listen · Thank you for listening in 2026",
-   "status": "Geplant",
+   "status": "Gepostet",
    "file": "",
    "url": "",
    "clip_fehlt": false
@@ -214,11 +263,11 @@
   {
    "id": "pc7",
    "nr": "#7",
-   "date": "2027-01-03",
-   "time": "23:00",
+   "date": "2027-01-01",
+   "time": "16:06",
    "platform": "IG · TikTok · FB",
    "target": "São Paulo · Losing My Shape",
-   "status": "Entwurf",
+   "status": "Gepostet",
    "file": "",
    "url": "",
    "clip_fehlt": false
@@ -230,6 +279,66 @@
    "time": "19:00",
    "platform": "IG · TikTok · FB",
    "target": "Midnight Mile · Nothing Is Forever",
+   "status": "Entwurf",
+   "file": "",
+   "url": "",
+   "clip_fehlt": false
+  },
+  {
+   "id": "li6",
+   "nr": "Listen #1",
+   "date": "2027-01-13",
+   "time": "19:00",
+   "platform": "IG · TikTok · FB",
+   "target": "Listen · One small tap helps our band",
+   "status": "Entwurf",
+   "file": "",
+   "url": "",
+   "clip_fehlt": false
+  },
+  {
+   "id": "pc8",
+   "nr": "#8",
+   "date": "2027-01-24",
+   "time": "19:00",
+   "platform": "IG · TikTok · FB",
+   "target": "Ciao Italia · Nothing Is Forever",
+   "status": "Geplant",
+   "file": "",
+   "url": "",
+   "clip_fehlt": false
+  },
+  {
+   "id": "li7",
+   "nr": "Listen #2",
+   "date": "2027-02-03",
+   "time": "19:00",
+   "platform": "IG · TikTok · FB",
+   "target": "Listen · All our songs. One link.",
+   "status": "Entwurf",
+   "file": "",
+   "url": "",
+   "clip_fehlt": false
+  },
+  {
+   "id": "li8",
+   "nr": "Listen #3",
+   "date": "2027-02-24",
+   "time": "19:00",
+   "platform": "IG · TikTok · FB",
+   "target": "Listen · Start with Losing My Shape",
+   "status": "Entwurf",
+   "file": "",
+   "url": "",
+   "clip_fehlt": false
+  },
+  {
+   "id": "li9",
+   "nr": "Listen #4",
+   "date": "2027-03-17",
+   "time": "19:00",
+   "platform": "IG · TikTok · FB",
+   "target": "Listen · Music for the drive home",
    "status": "Entwurf",
    "file": "",
    "url": "",
